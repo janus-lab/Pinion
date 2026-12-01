@@ -1,3 +1,73 @@
+# Pinion
+
+A music player for Mac for libraries that live in folders. Pinion is a
+fork of [Cog](https://github.com/losnoco/Cog): it plays everything Cog
+plays, through Cog's own audio engine and plugins, and adds a library and
+player built around albums and their covers, in the manner of Android
+players such as Poweramp. Open an album, press play, and leave the
+playlist to Pinion.
+
+## Features
+
+- **Immersive mode** (the Immersive button, the Window menu or ⌃⌘I): a
+  library and player window that takes the place of Cog's main window.
+  - Albums, Artists, Genres, Years, Songs and Folders as grids of covers,
+    each with a page of its own, and search of the page or of the whole
+    library (⇧⌘F).
+  - A player with the cover, seek bar, volume, Up Next, synced lyrics
+    (⇧⌘L) and a small visualizer, as a card, a compact or a full window
+    (⌃⌘P).
+  - Day, night or system themes, in colors from the playing cover, with
+    Liquid Glass on macOS 26 and later.
+- **A cover grid in the file browser.** Cog's file browser switches
+  between its tree and a grid of folder covers, one level at a time.
+- **Play order to rely on.** An album plays in track order, Shuffle
+  shuffles what you pressed it on, and Up Next shows what plays next.
+- **Light on memory and battery.** Covers are read at the size they are
+  shown and let go out of view, and the library window is freed a minute
+  after you leave it.
+
+Playing goes through Cog's playlist, so Cog's "When opening files"
+setting applies. The first time immersive mode opens, Pinion offers to
+set it to "Clear Playlist and Play", for a playlist that is only ever
+what you last pressed play on; Up Next's Clear button empties it at any
+time.
+
+## Changes to Cog
+
+Cog's window, playlist and settings are all still there: with immersive
+mode off and the file browser showing its tree, Cog works as it always
+has. Each change to Cog's own code is a commit of its own:
+
+- **Fixes.** MP3 files without audio frames, and local files read
+  through FFmpeg, no longer crash it. A hidden window's seek bar is no
+  longer redrawn. Songs added unsorted keep their order, so an album no
+  longer enters the playlist scrambled. Shuffle starts from the song you
+  played rather than the one before it, and after a relaunch it goes on
+  in its order rather than skipping and repeating songs.
+- **Its own app.** Pinion has its own name, icon and bundle identifier
+  (`io.github.janus-lab.pinion`), so it runs alongside Cog with
+  settings, playlists and folder access of its own. On its first launch,
+  choose your music folder with the file browser's Choose button.
+- **Privacy.** Pinion sends no crash reports (Cog's are sent only when a
+  build names a server, and Pinion names none) and checks for no updates.
+
+Everything below "Cog" further down is Cog's own readme, unchanged.
+
+## Building Pinion
+
+Follow Cog's [building from source](#building-from-source) steps below,
+then build the `Cog` scheme. The app is built as `Pinion.app`. Pinion's
+app group, `group.io.github.janus-lab.pinion`, is registered to no
+team, so set `PROVISIONING_PROFILE_SUPPORTED = NO` as those steps
+describe when you sign with your own team.
+
+## License
+
+Pinion is distributed, like Cog, under the GNU General Public License,
+version 2 ([COPYING](COPYING)). Its changes to Cog are the commits after
+Cog's own in this repository's history.
+
 # Cog
 
 [![buildable](https://github.com/losnoco/Cog/actions/workflows/debug.yml/badge.svg)](https://github.com/losnoco/Cog/actions/workflows/debug.yml)
