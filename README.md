@@ -1,11 +1,26 @@
-# Pinion
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/pinion-banner-dark.png">
+    <img src="brand/pinion-banner-light.png" alt="Pinion: a music player for Mac for libraries that live in folders, built on Cog" width="800">
+  </picture>
+</p>
 
-A music player for Mac for libraries that live in folders. Pinion is a
-fork of [Cog](https://github.com/losnoco/Cog): it plays everything Cog
-plays, through Cog's own audio engine and plugins, and adds a library and
-player built around albums and their covers, in the manner of Android
-players such as Poweramp. Open an album, press play, and leave the
+Pinion is a fork of [Cog](https://github.com/losnoco/Cog), the free,
+open-source audio player for Mac. It plays everything Cog plays, through
+Cog's own audio engine and plugins, and adds a library and player built
+around albums and their covers, in the manner of Android players such as
+Poweramp. Open an album, press play, and leave the
 playlist to Pinion.
+
+## Installing
+
+Download `Pinion-1.0.0.dmg` from
+[Releases](https://github.com/janus-lab/Pinion/releases/latest), open it
+and drag Pinion to Applications. Pinion isn't notarized by Apple, so the
+first time you open it, macOS says it can't verify it: click Done, open
+System Settings → Privacy & Security, and click Open Anyway beside the
+message about Pinion. Pinion needs macOS 12 or later, on Apple silicon or
+Intel.
 
 ## Features
 
@@ -61,6 +76,10 @@ then build the `Cog` scheme. The app is built as `Pinion.app`. Pinion's
 app group, `group.io.github.janus-lab.pinion`, is registered to no
 team, so set `PROVISIONING_PROFILE_SUPPORTED = NO` as those steps
 describe when you sign with your own team.
+
+`Scripts/make-dmg.sh` packs the Release build into
+`Pinion-<version>.dmg`, on the Desktop. Pinion's icon, logos and colors
+are in [brand](brand/README.md).
 
 ## License
 
