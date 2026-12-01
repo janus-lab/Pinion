@@ -2141,7 +2141,12 @@ static BOOL playlistIsLive(Playlist *playlist) {
 
 	// Auto start playback
 	if(shouldPlay && [[self content] count] > 0) {
-		[playbackController playEntry:urls[0]];
+		PlaylistEntry *first = urls[0];
+		// Shuffle goes on from the entry played. The order made as the
+		// entries went in started from the one playing before, which left
+		// this one anywhere in it, and what came before it unplayed.
+		if([self shuffle] != ShuffleOff) [self.playbackOrder resetShuffleInPlaylist:first.playlist current:first];
+		[playbackController playEntry:first];
 	}
 }
 
