@@ -321,17 +321,43 @@ import Foundation
 	private func shuffledEntry(at position: Int, in playlist: Playlist?, current: PlaylistEntry?) -> PlaylistEntry? {
 		guard let playlist else { return nil }
 		let entries = playlist.orderedEntries
+		var i = position
 		if shufflePlaylist != playlist {
+			// `position` was counted from `current`'s place as numbered now.
+			let before = current.map { Int($0.shuffleIndex) }
 			let stored = entries.sorted { $0.shuffleIndex < $1.shuffleIndex }
-			if Set(stored.map(\.shuffleIndex)).count == stored.count {
+			let numbers = stored.map { Int($0.shuffleIndex) }
+			let readsBack = Set(numbers).count == numbers.count
+			if readsBack {
 				shuffleList = stored
 				shufflePlaylist = playlist
+				// Numbered 0, 1, 2... again, as the places in this list are.
+				// Once repeat all has gone round, each entry holds its place in
+				// a later round, and the next place was past the end of this
+				// one; entries added or removed in a playlist not playing left
+				// a stray 0 or a gap.
+				if numbers.enumerated().contains(where: { $0.element != $0.offset }) {
+					renumberShuffle()
+					save()
+				}
 			} else {
 				// Never shuffled: from the entry asked about.
 				resetShuffle(in: playlist, current: current)
 			}
+			// With no current entry, `position` is a place in the order itself.
+			if let current, let before {
+				if shuffleList.contains(current) {
+					i = Int(current.shuffleIndex) + position - before
+				} else if readsBack {
+					// Removed while it played: on from the place after the one
+					// it had, or back from the one before.
+					let after = numbers.firstIndex { $0 > before } ?? numbers.count
+					i = after + position - before - (position > before ? 1 : 0)
+				} else {
+					i = position > before ? 0 : -1
+				}
+			}
 		}
-		var i = position
 		while i < 0 {
 			guard repeatMode == .all, !entries.isEmpty else { return nil }
 			addShuffledList(of: entries, atFront: true)

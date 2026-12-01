@@ -144,6 +144,33 @@ final class PlaybackOrderTests: XCTestCase {
 		XCTAssertEqual(played.count, 3)
 	}
 
+	func testShuffleGoesOnInItsOrderAfterARelaunch() throws {
+		defaults.set(PlaylistRepeatMode.all.rawValue, forKey: "repeat")
+		defaults.set(PlaylistShuffleMode.all.rawValue, forKey: "shuffle")
+		let entries = add(["A1", "A2", "A3", "A4"])
+		let playlist = try XCTUnwrap(entries[0].playlist)
+		let order = PlaybackOrder(defaults: defaults, save: {})
+		order.resetShuffle(in: playlist, current: entries[0])
+		// The first round, then two into the second, which repeat all
+		// numbers from 4.
+		var entry: PlaylistEntry? = entries[0]
+		for _ in 0 ..< 5 {
+			entry = order.nextEntry(after: entry)
+		}
+		let current = try XCTUnwrap(entry)
+		let stored = playlist.orderedEntries.sorted { $0.shuffleIndex < $1.shuffleIndex }
+		let place = try XCTUnwrap(stored.firstIndex(of: current))
+		// Launched again, the order is read back from the entries.
+		let relaunched = PlaybackOrder(defaults: defaults, save: {})
+		var played: [PlaylistEntry] = []
+		entry = current
+		for _ in place + 1 ..< stored.count {
+			entry = relaunched.nextEntry(after: entry)
+			played.append(try XCTUnwrap(entry))
+		}
+		XCTAssertEqual(played, Array(stored[(place + 1)...]), "the rest of the round, in its order")
+	}
+
 	func testCopiesGoToTheEndOfAnotherPlaylist() {
 		let (a, _) = twoPlaylists()
 		let first = model.playlists[0]
