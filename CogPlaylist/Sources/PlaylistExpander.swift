@@ -57,6 +57,9 @@ import UniformTypeIdentifiers
 	/// The files that came from listing a folder, as opposed to those
 	/// asked for by name.
 	private var listed = Set<URL>()
+	/// Where each key was first met among what was added, so that what
+	/// isn't sorted keeps the order it was added in.
+	private var positions: [String: Int] = [:]
 	private let lock = NSLock()
 
 	// MARK: - Listing
@@ -65,6 +68,12 @@ import UniformTypeIdentifiers
 	/// de-duplication.
 	@objc public func expand(_ urls: [URL]) -> [String: URL] {
 		var expanded: [String: URL] = [:]
+		func add(_ url: URL) {
+			let key = Self.key(for: url)
+			if expanded.updateValue(url, forKey: key) == nil, positions[key] == nil {
+				positions[key] = positions.count
+			}
+		}
 		var listedFolders = Set<URL>()
 		let step = urls.isEmpty ? 0 : 100 / Double(urls.count)
 		var done = 0.0
@@ -82,7 +91,7 @@ import UniformTypeIdentifiers
 				if isDirectory.boolValue {
 					sandbox?.addFolder(url)
 					for file in fileURLs(inFolder: url.path) {
-						expanded[Self.key(for: file)] = file
+						add(file)
 						listed.insert(file)
 					}
 				} else if addsOtherFilesInFolders {
@@ -90,17 +99,17 @@ import UniformTypeIdentifiers
 					if listedFolders.insert(folder).inserted {
 						sandbox?.requestFolder(forFile: url)
 						for file in fileURLs(inFolder: folder.path) {
-							expanded[Self.key(for: file)] = file
+							add(file)
 							listed.insert(file)
 						}
 					}
 					listed = listed.filter { $0.path != url.path }
 				} else {
 					sandbox?.addFile(url)
-					expanded[Self.key(for: url)] = url
+					add(url)
 				}
 			} else {
-				expanded[Self.key(for: url)] = url
+				add(url)
 			}
 		}
 		return expanded
@@ -227,12 +236,9 @@ import UniformTypeIdentifiers
 	/// The URLs to add, in order: each container's contents, and each other
 	/// file not already among them, that has a supported scheme and, for a
 	/// local file, a supported extension. With `sort`, in Finder's order of
-	/// their keys.
+	/// their keys; otherwise in the order they were added in.
 	@objc(validURLsFrom:sort:) public func validURLs(from loaded: [String: Any], sort: Bool) -> [URL] {
-		var keys = Array(loaded.keys)
-		if sort {
-			keys.sort { Self.finderCompare($0, $1) == .orderedAscending }
-		}
+		let keys = orderedKeys(loaded.keys, sort: sort)
 		let values = keys.map { loaded[$0]! }
 
 		// Containers' contents first, so a file a container already holds is
@@ -266,6 +272,16 @@ import UniformTypeIdentifiers
 			valid.append(url)
 		}
 		return valid
+	}
+
+	/// `keys` in Finder's order, or in the order `expand` met them. Not in
+	/// the dictionary's own order, which is a new one each launch: an album
+	/// added track by track went into the playlist shuffled.
+	func orderedKeys(_ keys: some Collection<String>, sort: Bool) -> [String] {
+		if sort {
+			return keys.sorted { Self.finderCompare($0, $1) == .orderedAscending }
+		}
+		return keys.sorted { (positions[$0] ?? .max, $0) < (positions[$1] ?? .max, $1) }
 	}
 
 	/// Whether the system itself knows the file's extension as audio. Such a

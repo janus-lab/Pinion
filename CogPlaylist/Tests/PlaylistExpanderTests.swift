@@ -82,6 +82,24 @@ final class PlaylistExpanderTests: XCTestCase {
 		XCTAssertEqual(last, 100, accuracy: 1e-9)
 	}
 
+	func testUnsortedKeepsTheOrderAddedIn() {
+		let expander = PlaylistExpander()
+		let stream = URL(string: "http://example.com/stream.mp3")!
+		let added = [folder.appendingPathComponent("b.flac"), stream, folder.appendingPathComponent("Disc 2/c.flac"), folder.appendingPathComponent("a.flac")]
+		// The second b.flac keeps the place of the first.
+		let expanded = expander.expand(added + [folder.appendingPathComponent("b.flac")])
+		XCTAssertEqual(expander.orderedKeys(expanded.keys, sort: false).map { expanded[$0]!.lastPathComponent },
+		               ["b.flac", "stream.mp3", "c.flac", "a.flac"])
+	}
+
+	func testSortedIsInFinderOrder() {
+		let expander = PlaylistExpander()
+		let added = ["b.flac", "Disc 2/c.flac", "a.flac"].map { folder.appendingPathComponent($0) }
+		let keys = expander.orderedKeys(expander.expand(added).keys, sort: true)
+		XCTAssertEqual(keys, keys.sorted { PlaylistExpander.finderCompare($0, $1) == .orderedAscending })
+		XCTAssertEqual(keys.count, 3)
+	}
+
 	func testFinderOrderTakesDigitsAsNumbersAndIgnoresCase() {
 		let sorted = ["track10", "Track2", "track1"].sorted { PlaylistExpander.finderCompare($0, $1) == .orderedAscending }
 		XCTAssertEqual(sorted, ["track1", "Track2", "track10"])
