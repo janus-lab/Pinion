@@ -14,10 +14,16 @@ import AppKit
 // For instance, for the first option to get this treatment, we want time stretching to stay enabled
 // for existing installations, but disable itself by default on new installs, to spare processing.
 
+/// Whether this build has a server to send crash reports to (SentryDSN in
+/// Info.plist). Without one, it neither asks nor sends.
+var sendsCrashReports: Bool {
+	!((Bundle.main.object(forInfoDictionaryKey: "SentryDSN") as? String) ?? "").isEmpty
+}
+
 @MainActor
 func showSentryConsent(_ window: NSWindow) {
 	let defaults = UserDefaults.standard
-	guard !defaults.bool(forKey: "sentryAskedConsent") else { return }
+	guard sendsCrashReports, !defaults.bool(forKey: "sentryAskedConsent") else { return }
 
 	window.orderFront(window)
 

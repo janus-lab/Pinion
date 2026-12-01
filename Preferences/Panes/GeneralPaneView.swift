@@ -160,8 +160,10 @@ struct GeneralPaneView: View {
             } header: {
                 Text("Track Info").bold()
             }
-            Section {
-                Toggle("Send crash reports and usage data", isOn: $prefs.sentryConsented)
+            if sendsCrashReports {
+                Section {
+                    Toggle("Send crash reports and usage data", isOn: $prefs.sentryConsented)
+                }
             }
 #if COG_SPARKLE
             Section {

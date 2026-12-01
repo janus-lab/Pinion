@@ -450,11 +450,15 @@ static BOOL consentLastEnabled = NO;
 	}
 
 	if([keyPath isEqualToString:@"values.sentryConsented"]) {
-		BOOL enabled = [[NSUserDefaults standardUserDefaults] boolForKey:@"sentryConsented"];
+		// Reports go only to a server the build names (SentryDSN in
+		// Info.plist): Cog's own server is for Cog's builds. With none, a
+		// consent given to Cog, whose settings this app shares, sends nothing.
+		NSString *dsn = [[NSBundle mainBundle] objectForInfoDictionaryKey:@"SentryDSN"];
+		BOOL enabled = [dsn length] && [[NSUserDefaults standardUserDefaults] boolForKey:@"sentryConsented"];
 		if(enabled != consentLastEnabled) {
 			if(enabled) {
 				[SentrySDK startWithConfigureOptions:^(SentryOptions *options) {
-					options.dsn = @"https://d70ca316b053af0573f4b48f742d4d8e@cog-analytics.losno.co/5";
+					options.dsn = dsn;
 					options.debug = YES; // Enabled debug when first installing is always helpful
 
 					// Disable hang detection, lots of false positives still
