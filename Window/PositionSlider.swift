@@ -77,12 +77,48 @@ class PositionSlider: TrackingSlider {
 		defaults.set(!defaults.bool(forKey: key), forKey: key)
 	}
 
+	/// The position while the window can't be seen (minimized, hidden, or
+	/// put away for another window), applied when it can be again. It is
+	/// posted five times a second, and each one laid out the toolbar and
+	/// drew the bar and the time of a window no one could see.
+	private var pendingValue: Double?
+
 	override var doubleValue: Double {
-		get { super.doubleValue }
+		get { pendingValue ?? super.doubleValue }
 		set {
+			if let window, !window.occlusionState.contains(.visible), !isTracking {
+				pendingValue = newValue
+				return
+			}
+			pendingValue = nil
 			positionTextField?.currentTime = Int(newValue)
 			super.doubleValue = newValue
 		}
+	}
+
+	override func viewWillMove(toWindow newWindow: NSWindow?) {
+		super.viewWillMove(toWindow: newWindow)
+		if let window {
+			NotificationCenter.default.removeObserver(self, name: NSWindow.didChangeOcclusionStateNotification, object: window)
+		}
+		if let newWindow {
+			NotificationCenter.default.addObserver(self, selector: #selector(windowDidChangeOcclusionState(_:)), name: NSWindow.didChangeOcclusionStateNotification, object: newWindow)
+		}
+	}
+
+	override func viewDidMoveToWindow() {
+		super.viewDidMoveToWindow()
+		catchUp()
+	}
+
+	@objc private func windowDidChangeOcclusionState(_ notification: Notification) {
+		catchUp()
+	}
+
+	private func catchUp() {
+		guard let value = pendingValue else { return }
+		if let window, !window.occlusionState.contains(.visible) { return }
+		doubleValue = value
 	}
 
 	override var maxValue: Double {
