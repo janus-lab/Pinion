@@ -307,6 +307,8 @@ final class FolderArtworkLoader: @unchecked Sendable {
 	private static let audioTypes = Set(((AudioPlayer.fileTypes() as? [String]) ?? []).map { $0.lowercased() })
 
 	private func embeddedArtwork(of file: URL, size: Int) -> CGImage? {
+		// A file that stops Cog when its tags are read is left alone here too.
+		guard !ImmersiveSkipList.shared.contains(file.standardizedFileURL.path) else { return nil }
 		guard let data = CogTagReader.metadata(of: file)["albumArt"] as? Data, !data.isEmpty else {
 			return nil
 		}
@@ -439,7 +441,9 @@ final class TrackTagLoader: @unchecked Sendable {
 	}
 
 	private static func readTags(of url: URL) -> TrackTags {
-		let metadata = CogTagReader.metadata(of: url)
+		// A file that stops Cog when its tags are read is shown by its file name.
+		let skipped = ImmersiveSkipList.shared.contains(url.standardizedFileURL.path)
+		let metadata = skipped ? [:] : CogTagReader.metadata(of: url)
 		let title = firstValue(metadata, "title")
 		let track = firstValue(metadata, "tracknumber", "tracknum", "track").map { Int(($0 as NSString).intValue) } ?? 0
 		let disc = firstValue(metadata, "discnumber", "discnum", "disc").map { Int(($0 as NSString).intValue) } ?? 0

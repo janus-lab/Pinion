@@ -48,6 +48,17 @@
         }
       }
     },
+    "%@ songs · %@ albums" : {
+      "comment" : "Immersive library size",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ canciones · %@ álbumes"
+          }
+        }
+      }
+    },
     "%@ · %@%@" : {
       "comment" : "Signal integrity, Cog output format, and exclusive transport status",
       "localizations" : {
@@ -417,6 +428,181 @@
         }
       }
     },
+    "%ld albums" : {
+      "comment" : "Immersive: number of albums",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld album"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld albums"
+                }
+              }
+            }
+          }
+        },
+        "es" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld álbum"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld álbumes"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%ld artists" : {
+      "comment" : "Immersive: number of artists",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld artist"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld artists"
+                }
+              }
+            }
+          }
+        },
+        "es" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld artista"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld artistas"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%ld files stop Cog when their tags are read, and are listed by name. They are in %@." : {
+      "comment" : "Immersive skipped files",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld archivos detienen Cog al leer sus etiquetas y se muestran por su nombre. Están en %@."
+          }
+        }
+      }
+    },
+    "%ld folders" : {
+      "comment" : "Immersive: number of folders",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld folder"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld folders"
+                }
+              }
+            }
+          }
+        },
+        "es" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld carpeta"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld carpetas"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%ld genres" : {
+      "comment" : "Immersive: number of genres",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld genre"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld genres"
+                }
+              }
+            }
+          }
+        },
+        "es" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld género"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld géneros"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "%ld of %ld bands, %@ to %@ dB" : {
       "comment" : "Signal Inspector: equalizer bands moved, and their range in dB",
       "localizations" : {
@@ -468,6 +654,88 @@
                 "stringUnit" : {
                   "state" : "translated",
                   "value" : "%ld canciones"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%ld songs not counted: their length isn't known yet." : {
+      "comment" : "Immersive Up Next summary tooltip",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld song not counted: its length isn't known yet."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld songs not counted: their length isn't known yet."
+                }
+              }
+            }
+          }
+        },
+        "es" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld canción sin contar: aún no se conoce su duración."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld canciones sin contar: aún no se conoce su duración."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%ld years" : {
+      "comment" : "Immersive: number of years",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld year"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld years"
+                }
+              }
+            }
+          }
+        },
+        "es" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld año"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%ld años"
                 }
               }
             }
@@ -703,6 +971,17 @@
         }
       }
     },
+    "ALBUM" : {
+      "comment" : "Immersive album page label",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ÁLBUM"
+          }
+        }
+      }
+    },
     "Album Artist" : {
       "comment" : "Tag editor field",
       "localizations" : {
@@ -745,6 +1024,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Álbum:"
+          }
+        }
+      }
+    },
+    "Albums" : {
+      "comment" : "Immersive category",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Álbumes"
           }
         }
       }
@@ -827,6 +1117,17 @@
         }
       }
     },
+    "ARTIST" : {
+      "comment" : "Immersive artist page label",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ARTISTA"
+          }
+        }
+      }
+    },
     "Artist:" : {
       "comment" : "Label for the artist field in the info inspector.",
       "isCommentAutoGenerated" : true,
@@ -839,6 +1140,17 @@
         }
       }
     },
+    "Artists" : {
+      "comment" : "Immersive category",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Artistas"
+          }
+        }
+      }
+    },
     "Artwork" : {
       "comment" : "Acknowledgements group of icons and artwork",
       "localizations" : {
@@ -846,6 +1158,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Iconos e ilustraciones"
+          }
+        }
+      }
+    },
+    "Artwork Backdrop" : {
+      "comment" : "Immersive menu: blurred cover behind everything",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Portada de fondo"
           }
         }
       }
@@ -916,6 +1239,17 @@
         }
       }
     },
+    "Aurora" : {
+      "comment" : "Immersive palette name",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aurora"
+          }
+        }
+      }
+    },
     "Automatic (%@)" : {
       "comment" : "A choice in the spatial audio device picker; the argument is what Cog detected, Headphones, Speakers or Off.",
       "localizations" : {
@@ -934,6 +1268,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Atrás"
+          }
+        }
+      }
+    },
+    "Back (⌘[)" : {
+      "comment" : "Immersive back button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atrás (⌘[)"
+          }
+        }
+      }
+    },
+    "Back to the classic view (⌃⌘I)" : {
+      "comment" : "Classic button tooltip",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volver a la vista clásica (⌃⌘I)"
           }
         }
       }
@@ -1350,6 +1706,28 @@
         }
       }
     },
+    "Citrus" : {
+      "comment" : "Immersive palette name",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cítrico"
+          }
+        }
+      }
+    },
+    "Classic" : {
+      "comment" : "Button switching back to the classic view",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clásico"
+          }
+        }
+      }
+    },
     "Clear" : {
       "comment" : "The Spotlight panel: the button that empties the search field",
       "localizations" : {
@@ -1369,6 +1747,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Limpiar playlist y reproducir"
+          }
+        }
+      }
+    },
+    "Click for the next style; right-click for all of them" : {
+      "comment" : "Immersive visualizer tooltip",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic para el siguiente estilo; clic derecho para verlos todos"
           }
         }
       }
@@ -1599,6 +1988,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Iconos del dock coloridos"
+          }
+        }
+      }
+    },
+    "Colors" : {
+      "comment" : "Immersive color menu heading",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Colores"
           }
         }
       }
@@ -2015,6 +2415,17 @@
         }
       }
     },
+    "Curve" : {
+      "comment" : "Immersive visualizer style",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Curva"
+          }
+        }
+      }
+    },
     "Cut to a new preset on strong beats" : {
       "comment" : "projectM setting",
       "localizations" : {
@@ -2056,6 +2467,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fecha:"
+          }
+        }
+      }
+    },
+    "Day" : {
+      "comment" : "Immersive theme: light",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Día"
           }
         }
       }
@@ -2416,6 +2838,28 @@
         }
       }
     },
+    "Dots" : {
+      "comment" : "Immersive visualizer style",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Puntos"
+          }
+        }
+      }
+    },
+    "Double-click to play" : {
+      "comment" : "Immersive queue row tooltip",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz doble clic para reproducir"
+          }
+        }
+      }
+    },
     "Download" : {
       "comment" : "projectM preset pack button",
       "localizations" : {
@@ -2482,6 +2926,17 @@
         }
       }
     },
+    "Dynamic (from artwork)" : {
+      "comment" : "Immersive colors taken from the cover",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dinámico (de la portada)"
+          }
+        }
+      }
+    },
     "Each chapter ends where the next one starts, and the last where the file ends." : {
       "comment" : "Tag editor: chapters section note",
       "localizations" : {
@@ -2522,6 +2977,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Editando %lld archivos"
+          }
+        }
+      }
+    },
+    "Ember" : {
+      "comment" : "Immersive palette name",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brasa"
           }
         }
       }
@@ -2957,6 +3423,17 @@
         }
       }
     },
+    "Find Lyrics on LRCLIB" : {
+      "comment" : "Immersive lyrics: turn on the lookup",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar la letra en LRCLIB"
+          }
+        }
+      }
+    },
     "Find your token on ListenBrainz" : {
       "comment" : "ListenBrainz settings link",
       "localizations" : {
@@ -2998,6 +3475,50 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Float32, exacto"
+          }
+        }
+      }
+    },
+    "Folder" : {
+      "comment" : "Immersive search result kind",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carpeta"
+          }
+        }
+      }
+    },
+    "FOLDER" : {
+      "comment" : "Immersive folder page label",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CARPETA"
+          }
+        }
+      }
+    },
+    "Folders" : {
+      "comment" : "Immersive category",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carpetas"
+          }
+        }
+      }
+    },
+    "Folders opens inside this folder, here and in the classic view when Cog starts. Choose it again to stop." : {
+      "comment" : "Immersive folder menu tooltip",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carpetas se abre en esta carpeta, aquí y en la vista clásica, al iniciar Cog. Elígelo de nuevo para dejar de hacerlo."
           }
         }
       }
@@ -3052,6 +3573,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Para los visualizadores de espectro, vúmetro, forma de onda y SC-55. Una tasa menor usa menos CPU y energía. projectM tiene la suya, más abajo."
+          }
+        }
+      }
+    },
+    "Forest" : {
+      "comment" : "Immersive palette name",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosque"
           }
         }
       }
@@ -3314,6 +3846,28 @@
         }
       }
     },
+    "Genres" : {
+      "comment" : "Immersive category",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Géneros"
+          }
+        }
+      }
+    },
+    "Glacier" : {
+      "comment" : "Immersive palette name",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glaciar"
+          }
+        }
+      }
+    },
     "GrantPathMessage" : {
       "comment" : "Message to new users regarding file permissions",
       "localizations" : {
@@ -3378,6 +3932,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Abrir para conceder acceso a la carpeta contenedora"
+          }
+        }
+      }
+    },
+    "Graphite" : {
+      "comment" : "Immersive palette name",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grafito"
           }
         }
       }
@@ -3486,6 +4051,17 @@
     "HH:MM:SS" : {
       "shouldTranslate" : false
     },
+    "Hide Visualizer" : {
+      "comment" : "Immersive visualizer menu",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocultar visualizador"
+          }
+        }
+      }
+    },
     "High" : {
       "comment" : "projectM detail: fine, costs more GPU",
       "localizations" : {
@@ -3576,6 +4152,39 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Buffer de transmisión HTTP/HTTPS"
+          }
+        }
+      }
+    },
+    "Immersive" : {
+      "comment" : "Button switching to the immersive mode",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inmersivo"
+          }
+        }
+      }
+    },
+    "Immersive Mode" : {
+      "comment" : "Window menu item, beside Toggle Mini Mode",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modo inmersivo"
+          }
+        }
+      }
+    },
+    "In the whole library" : {
+      "comment" : "Immersive library search page subtitle",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En toda la biblioteca"
           }
         }
       }
@@ -3779,6 +4388,17 @@
         }
       }
     },
+    "Lagoon" : {
+      "comment" : "Immersive palette name",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laguna"
+          }
+        }
+      }
+    },
     "Laminar" : {
       "comment" : "A choice in the \"Phase:\" picker for a laminar sound.",
       "isCommentAutoGenerated" : true,
@@ -3787,6 +4407,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Laminar"
+          }
+        }
+      }
+    },
+    "Large" : {
+      "comment" : "Immersive tile size",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grande"
           }
         }
       }
@@ -3833,6 +4464,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Permite que clientes MCP como Claude controlen la reproducción y la playlist. Agrega el comando de abajo a tu cliente MCP (stdio); solo se conecta a Cog en este Mac y funciona solo mientras esté activado."
+          }
+        }
+      }
+    },
+    "Library" : {
+      "comment" : "Immersive search scope",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biblioteca"
+          }
+        }
+      }
+    },
+    "LIBRARY" : {
+      "comment" : "Immersive category rail heading",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BIBLIOTECA"
           }
         }
       }
@@ -4011,6 +4664,17 @@
         }
       }
     },
+    "Looking for music…" : {
+      "comment" : "Immersive scan starting",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscando música…"
+          }
+        }
+      }
+    },
     "LoSnoCo and the LoSnoCo logo are registered trademarks of Kevin López Brante in Chile (INAPI registration no. %@)." : {
       "comment" : "Trademark notice under the LoSnoCo wordmark in the credits; hidden until the registration number is set",
       "localizations" : {
@@ -4099,6 +4763,17 @@
         }
       }
     },
+    "Lyrics (⇧⌘L)" : {
+      "comment" : "Immersive lyrics button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Letras (⇧⌘L)"
+          }
+        }
+      }
+    },
     "Maintained by" : {
       "comment" : "Credits section heading",
       "localizations" : {
@@ -4106,6 +4781,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mantenido por"
+          }
+        }
+      }
+    },
+    "Match System" : {
+      "comment" : "Immersive theme: follow the system appearance",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Igual que el sistema"
           }
         }
       }
@@ -4129,6 +4815,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Los clientes MCP solo pueden controlar Cog en macOS 13 o posterior."
+          }
+        }
+      }
+    },
+    "Medium" : {
+      "comment" : "Immersive tile size",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mediano"
           }
         }
       }
@@ -4165,6 +4862,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Variedad de MIDI:"
+          }
+        }
+      }
+    },
+    "Mirror" : {
+      "comment" : "Immersive visualizer style",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Espejo"
           }
         }
       }
@@ -4280,6 +4988,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Varios valores"
+          }
+        }
+      }
+    },
+    "Music folder not found" : {
+      "comment" : "Immersive library: the folder can't be read",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se encontró la carpeta de música"
           }
         }
       }
@@ -4400,6 +5119,17 @@
         }
       }
     },
+    "Night" : {
+      "comment" : "Immersive theme: dark",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noche"
+          }
+        }
+      }
+    },
     "No active audio output." : {
       "comment" : "No active audio output tooltip",
       "localizations" : {
@@ -4423,6 +5153,17 @@
         }
       }
     },
+    "No lyrics for this song." : {
+      "comment" : "Immersive lyrics: none found",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay letra para esta canción."
+          }
+        }
+      }
+    },
     "No lyrics. Cog can look them up on LRCLIB: turn that on in Settings." : {
       "comment" : "A message that appears when there are no lyrics for a song.",
       "isCommentAutoGenerated" : true,
@@ -4431,6 +5172,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sin letra. Cog puede buscarla en LRCLIB: actívalo en Configuración."
+          }
+        }
+      }
+    },
+    "No music folder is chosen.\nChoose it in the file browser of the classic view." : {
+      "comment" : "Immersive: no root folder",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No has elegido una carpeta de música.\nElígela en el explorador de archivos de la vista clásica."
+          }
+        }
+      }
+    },
+    "No songs found in the music folder.\nChoose it in the file browser of the classic view." : {
+      "comment" : "Immersive empty library",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se encontraron canciones en la carpeta de música.\nElígela en el explorador de archivos de la vista clásica."
           }
         }
       }
@@ -4499,6 +5262,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "No indicada en el código fuente"
+          }
+        }
+      }
+    },
+    "Nothing in your library matches “%@”." : {
+      "comment" : "Immersive empty library search",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nada en tu biblioteca coincide con “%@”."
+          }
+        }
+      }
+    },
+    "Nothing on this page matches “%@”.\nSwitch the search to Library (⇧⌘F) to look everywhere." : {
+      "comment" : "Immersive empty search",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nada en esta página coincide con “%@”.\nCambia la búsqueda a Biblioteca (⇧⌘F) para buscar en todas partes."
           }
         }
       }
@@ -4998,6 +5783,28 @@
         }
       }
     },
+    "Pick an album to start" : {
+      "comment" : "Immersive empty player hint",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige un álbum para empezar"
+          }
+        }
+      }
+    },
+    "Pinch on the trackpad for any size" : {
+      "comment" : "Immersive options menu hint",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pellizca en el trackpad para cualquier tamaño"
+          }
+        }
+      }
+    },
     "Pitch" : {
       "comment" : "The name of the pitch slider.",
       "isCommentAutoGenerated" : true,
@@ -5056,6 +5863,17 @@
         }
       }
     },
+    "Play All" : {
+      "comment" : "Immersive play all button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reproducir todo"
+          }
+        }
+      }
+    },
     "Play Count" : {
       "comment" : "Play Count title",
       "localizations" : {
@@ -5091,6 +5909,17 @@
         }
       }
     },
+    "Play or pause" : {
+      "comment" : "Immersive play button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reproducir o pausar"
+          }
+        }
+      }
+    },
     "Play this folder" : {
       "comment" : "File tree grid play button tooltip",
       "localizations" : {
@@ -5098,6 +5927,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Reproducir esta carpeta"
+          }
+        }
+      }
+    },
+    "Playback position" : {
+      "comment" : "Immersive seek bar, for VoiceOver",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Posición de reproducción"
           }
         }
       }
@@ -5114,6 +5954,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Reproducir"
+          }
+        }
+      }
+    },
+    "Player" : {
+      "comment" : "Button showing the player alone",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reproductor"
           }
         }
       }
@@ -5600,6 +6451,28 @@
         }
       }
     },
+    "Reading your music folder…\nAlbums appear here as soon as the first scan finishes." : {
+      "comment" : "Immersive first scan",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leyendo tu carpeta de música…\nLos álbumes aparecerán aquí en cuanto termine el primer análisis."
+          }
+        }
+      }
+    },
+    "Reading your music folder…\nSearch again when the first scan finishes." : {
+      "comment" : "Immersive library search during first scan",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leyendo tu carpeta de música…\nVuelve a buscar cuando termine el primer análisis."
+          }
+        }
+      }
+    },
     "Rebuild Rows" : {
       "comment" : "Tag editor: rebuild chapter rows",
       "localizations" : {
@@ -5629,6 +6502,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "¿Reconstruir sus filas en las playlists para que coincidan? Las filas de los capítulos anteriores se reemplazan por filas de los nuevos."
+          }
+        }
+      }
+    },
+    "Recently Added" : {
+      "comment" : "Immersive album sort",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añadidos recientemente"
           }
         }
       }
@@ -5783,6 +6667,61 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Renombrar…"
+          }
+        }
+      }
+    },
+    "Repeat" : {
+      "comment" : "Immersive repeat button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repetir"
+          }
+        }
+      }
+    },
+    "Repeat: all" : {
+      "comment" : "Immersive repeat state",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repetir: todo"
+          }
+        }
+      }
+    },
+    "Repeat: off" : {
+      "comment" : "Immersive repeat state",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repetir: desactivado"
+          }
+        }
+      }
+    },
+    "Repeat: this album" : {
+      "comment" : "Immersive repeat state",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repetir: este álbum"
+          }
+        }
+      }
+    },
+    "Repeat: this song" : {
+      "comment" : "Immersive repeat state",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repetir: esta canción"
           }
         }
       }
@@ -6094,6 +7033,17 @@
         }
       }
     },
+    "Sakura" : {
+      "comment" : "Immersive palette name",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sakura"
+          }
+        }
+      }
+    },
     "Sample conversion" : {
       "comment" : "Signal Inspector stage: samples converted to Float32 for processing",
       "localizations" : {
@@ -6185,6 +7135,28 @@
         }
       }
     },
+    "Scan the music folder for changes. Option-click to read every file's tags again." : {
+      "comment" : "Immersive rescan button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar cambios en la carpeta de música. Haz clic con Opción para volver a leer las etiquetas de todos los archivos."
+          }
+        }
+      }
+    },
+    "Scanning… %@ of %@" : {
+      "comment" : "Immersive scan progress",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analizando… %@ de %@"
+          }
+        }
+      }
+    },
     "Search" : {
       "comment" : "projectM preset browser search field",
       "localizations" : {
@@ -6192,6 +7164,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Buscar"
+          }
+        }
+      }
+    },
+    "Search every artist, album, folder and song (⇧⌘F)" : {
+      "comment" : "Immersive search scope tooltip",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar en todos los artistas, álbumes, carpetas y canciones (⇧⌘F)"
           }
         }
       }
@@ -6214,6 +7197,39 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Resultados de la búsqueda"
+          }
+        }
+      }
+    },
+    "Search the whole library" : {
+      "comment" : "Immersive search placeholder, library scope",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar en toda la biblioteca"
+          }
+        }
+      }
+    },
+    "Search this page" : {
+      "comment" : "Immersive search placeholder",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar en esta página"
+          }
+        }
+      }
+    },
+    "Search what this page shows (⌘F)" : {
+      "comment" : "Immersive search scope tooltip",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar en lo que muestra esta página (⌘F)"
           }
         }
       }
@@ -6520,6 +7536,17 @@
         }
       }
     },
+    "Show in Finder" : {
+      "comment" : "Immersive folder menu",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar en Finder"
+          }
+        }
+      }
+    },
     "Show info about" : {
       "comment" : "Preferences: which track the Info Inspector, Lyrics and the mini player show",
       "localizations" : {
@@ -6586,6 +7613,28 @@
         }
       }
     },
+    "Show the library again (⌃⌘P)" : {
+      "comment" : "Library button tooltip",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volver a mostrar la biblioteca (⌃⌘P)"
+          }
+        }
+      }
+    },
+    "Show the player alone, in a smaller window (⌃⌘P)" : {
+      "comment" : "Player button tooltip",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar solo el reproductor, en una ventana más pequeña (⌃⌘P)"
+          }
+        }
+      }
+    },
     "Show the playing track in bold" : {
       "comment" : "A toggle in the Playlist preferences that draws the playing track's row in bold.",
       "localizations" : {
@@ -6593,6 +7642,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mostrar en negrita la pista en reproducción"
+          }
+        }
+      }
+    },
+    "Show this album" : {
+      "comment" : "Immersive cover tooltip",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar este álbum"
+          }
+        }
+      }
+    },
+    "Show this artist" : {
+      "comment" : "Immersive artist tooltip",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar este artista"
           }
         }
       }
@@ -6618,6 +7689,17 @@
         }
       }
     },
+    "Shuffle" : {
+      "comment" : "Immersive header shuffle button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aleatorio"
+          }
+        }
+      }
+    },
     "Shuffle presets" : {
       "comment" : "projectM setting",
       "localizations" : {
@@ -6625,6 +7707,39 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Preajustes en orden aleatorio"
+          }
+        }
+      }
+    },
+    "Shuffle: albums" : {
+      "comment" : "Immersive shuffle state",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aleatorio: álbumes"
+          }
+        }
+      }
+    },
+    "Shuffle: all songs" : {
+      "comment" : "Immersive shuffle state",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aleatorio: todas las canciones"
+          }
+        }
+      }
+    },
+    "Shuffle: off" : {
+      "comment" : "Immersive shuffle state",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aleatorio: desactivado"
           }
         }
       }
@@ -6701,6 +7816,17 @@
         }
       }
     },
+    "Small" : {
+      "comment" : "Immersive tile size",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pequeño"
+          }
+        }
+      }
+    },
     "Smooth" : {
       "localizations" : {
         "es" : {
@@ -6729,6 +7855,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Suave"
+          }
+        }
+      }
+    },
+    "Songs" : {
+      "comment" : "Immersive category",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canciones"
+          }
+        }
+      }
+    },
+    "Sort Albums By" : {
+      "comment" : "Immersive options menu heading",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordenar álbumes por"
           }
         }
       }
@@ -7010,6 +8158,17 @@
         }
       }
     },
+    "Still to play after this song: %@" : {
+      "comment" : "Immersive Up Next summary tooltip",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Por reproducir después de esta canción: %@"
+          }
+        }
+      }
+    },
     "Stop icon:" : {
       "comment" : "A label displayed next to a button that allows the user to choose a custom stop icon for the dock.",
       "isCommentAutoGenerated" : true,
@@ -7120,6 +8279,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Paquetes Swift"
+          }
+        }
+      }
+    },
+    "Switch to the immersive mode (⌃⌘I)" : {
+      "comment" : "Immersive button tooltip",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambiar al modo inmersivo (⌃⌘I)"
           }
         }
       }
@@ -7468,6 +8638,28 @@
         }
       }
     },
+    "Theme" : {
+      "comment" : "Immersive theme menu heading",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tema"
+          }
+        }
+      }
+    },
+    "Theme and colors" : {
+      "comment" : "Immersive theme button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tema y colores"
+          }
+        }
+      }
+    },
     "This field holds several values. Typing over it saves one." : {
       "comment" : "Tag editor: a field with repeated values",
       "localizations" : {
@@ -7475,6 +8667,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Este campo tiene varios valores. Si lo reescribes, se guarda uno solo."
+          }
+        }
+      }
+    },
+    "This folder is empty." : {
+      "comment" : "Immersive empty page",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esta carpeta está vacía."
           }
         }
       }
@@ -7490,6 +8693,17 @@
         }
       }
     },
+    "This is no longer in your library." : {
+      "comment" : "Immersive: page of something removed",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esto ya no está en tu biblioteca."
+          }
+        }
+      }
+    },
     "This is one of the fields above, which takes its place when edited." : {
       "comment" : "Tag editor: a free-form tag that is also one of the named fields",
       "localizations" : {
@@ -7501,6 +8715,17 @@
         }
       }
     },
+    "This Page" : {
+      "comment" : "Immersive search scope",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esta página"
+          }
+        }
+      }
+    },
     "This program has been made possible through contributions from users like you." : {
       "comment" : "Closing line of the credits",
       "localizations" : {
@@ -7508,6 +8733,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Este programa ha sido posible gracias a las contribuciones de usuarios y usuarias como tú."
+          }
+        }
+      }
+    },
+    "Tile Size" : {
+      "comment" : "Immersive options menu heading",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamaño de las miniaturas"
           }
         }
       }
@@ -7795,6 +9031,17 @@
         }
       }
     },
+    "Turns on Cog's “Look up missing lyrics on LRCLIB” setting: the song's title, artist, album and length are sent to lrclib.net." : {
+      "comment" : "Immersive lyrics lookup button tooltip",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activa la opción de Cog “Buscar en LRCLIB las letras que falten”: el título, el artista, el álbum y la duración de la canción se envían a lrclib.net."
+          }
+        }
+      }
+    },
     "Turns the device's own volume control, if it has one, all the way up while Cog holds the device, and back down afterwards, so that it does not change the samples either. Check the level first: Cog's volume and your amplifier's are then all that is left." : {
       "comment" : "Help text for the full device volume toggle.",
       "localizations" : {
@@ -7802,6 +9049,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sube al máximo el control de volumen propio del dispositivo, si lo tiene, mientras Cog lo reserva, y lo vuelve a bajar después, para que tampoco altere las muestras. Compruebe antes el nivel: entonces solo quedan el volumen de Cog y el de su amplificador."
+          }
+        }
+      }
+    },
+    "type more to narrow it down" : {
+      "comment" : "Immersive library search: too many results",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "escribe más para acotar"
           }
         }
       }
@@ -7851,6 +9109,39 @@
         }
       }
     },
+    "Unknown Artist" : {
+      "comment" : "Immersive library: no artist tag",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Artista desconocido"
+          }
+        }
+      }
+    },
+    "Unknown Genre" : {
+      "comment" : "Immersive library: no genre tag",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Género desconocido"
+          }
+        }
+      }
+    },
+    "Unknown Year" : {
+      "comment" : "Immersive library: no year tag",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Año desconocido"
+          }
+        }
+      }
+    },
     "Unknown: the decoder did not describe its samples." : {
       "comment" : "Tooltip heading when Cog cannot tell whether it changes the samples",
       "localizations" : {
@@ -7891,6 +9182,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Descomprimiendo…"
+          }
+        }
+      }
+    },
+    "UP NEXT" : {
+      "comment" : "Immersive queue heading",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A CONTINUACIÓN"
           }
         }
       }
@@ -8072,6 +9374,17 @@
         }
       }
     },
+    "Various Artists" : {
+      "comment" : "Immersive library: album with several artists",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Varios artistas"
+          }
+        }
+      }
+    },
     "Varispeed" : {
       "comment" : "Time stretch engine: resampling, so the pitch follows the tempo",
       "localizations" : {
@@ -8095,6 +9408,17 @@
         }
       }
     },
+    "View options" : {
+      "comment" : "Immersive view options button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opciones de visualización"
+          }
+        }
+      }
+    },
     "Visualizations" : {
       "comment" : "Preference pane title",
       "localizations" : {
@@ -8102,6 +9426,39 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Visualizaciones"
+          }
+        }
+      }
+    },
+    "Visualizer" : {
+      "comment" : "Immersive theme menu heading",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visualizador"
+          }
+        }
+      }
+    },
+    "Visualizer: %@" : {
+      "comment" : "Immersive visualizer accessibility label",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visualizador: %@"
+          }
+        }
+      }
+    },
+    "Visualizer; right-click for its styles" : {
+      "comment" : "Immersive visualizer button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visualizador; haz clic derecho para ver sus estilos"
           }
         }
       }
@@ -8193,6 +9550,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Advertir sobre destellos antes de abrir"
+          }
+        }
+      }
+    },
+    "Wave" : {
+      "comment" : "Immersive visualizer style",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onda"
           }
         }
       }
@@ -8320,6 +9688,28 @@
       "isCommentAutoGenerated" : true,
       "shouldTranslate" : false
     },
+    "Year" : {
+      "comment" : "Immersive album sort",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Año"
+          }
+        }
+      }
+    },
+    "Years" : {
+      "comment" : "Immersive category",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Años"
+          }
+        }
+      }
+    },
     "Zero Order Hold" : {
       "comment" : "Option in the \"Resampling:\" picker for zero order hold resampling.",
       "isCommentAutoGenerated" : true,
@@ -8328,6 +9718,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Retención de orden cero"
+          }
+        }
+      }
+    },
+    "“%@”" : {
+      "comment" : "Immersive library search page title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@”"
           }
         }
       }

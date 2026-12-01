@@ -59,6 +59,15 @@
 		173855FF0E0CC81F00488CD4 /* FileTreeOutlineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 173855FE0E0CC81F00488CD4 /* FileTreeOutlineView.swift */; };
 		C0F1A0000000000000000002 /* FileTreeGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F1A0000000000000000001 /* FileTreeGridView.swift */; };
 		C0F1A0000000000000000004 /* FolderArtworkLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F1A0000000000000000003 /* FolderArtworkLoader.swift */; };
+		C0F1A0000000000000000006 /* ImmersiveTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F1A0000000000000000005 /* ImmersiveTheme.swift */; };
+		C0F1A0000000000000000008 /* ImmersiveLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F1A0000000000000000007 /* ImmersiveLibrary.swift */; };
+		C0F1A000000000000000000A /* ImmersiveControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F1A0000000000000000009 /* ImmersiveControls.swift */; };
+		C0F1A000000000000000000C /* ImmersiveBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F1A000000000000000000B /* ImmersiveBrowserView.swift */; };
+		C0F1A000000000000000000E /* ImmersiveNowPlayingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F1A000000000000000000D /* ImmersiveNowPlayingView.swift */; };
+		C0F1A0000000000000000010 /* ImmersiveWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F1A000000000000000000F /* ImmersiveWindowController.swift */; };
+		C0F1A0000000000000000013 /* ImmersivePlayerLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F1A0000000000000000012 /* ImmersivePlayerLayout.swift */; };
+		C0F1A0000000000000000015 /* ImmersiveVisualizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F1A0000000000000000014 /* ImmersiveVisualizer.swift */; };
+		C0F1A0000000000000000017 /* ImmersiveLyricsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F1A0000000000000000016 /* ImmersiveLyricsView.swift */; };
 		835F00D10000000000000020 /* PlaybackButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 835F00D1000000000000001F /* PlaybackButtons.swift */; };
 		1755E1F90BA0D2B600CA3560 /* PlaylistLoader.m in Sources */ = {isa = PBXBuildFile; fileRef = 1755E1F70BA0D2B600CA3560 /* PlaylistLoader.m */; };
 		1770429C0B8BC53600B86321 /* AppController.m in Sources */ = {isa = PBXBuildFile; fileRef = 177042980B8BC53600B86321 /* AppController.m */; };
@@ -990,6 +999,15 @@
 		173855FE0E0CC81F00488CD4 /* FileTreeOutlineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FileTreeOutlineView.swift; path = FileTree/FileTreeOutlineView.swift; sourceTree = "<group>"; };
 		C0F1A0000000000000000001 /* FileTreeGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FileTreeGridView.swift; path = FileTree/FileTreeGridView.swift; sourceTree = "<group>"; };
 		C0F1A0000000000000000003 /* FolderArtworkLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FolderArtworkLoader.swift; path = FileTree/FolderArtworkLoader.swift; sourceTree = "<group>"; };
+		C0F1A0000000000000000005 /* ImmersiveTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ImmersiveTheme.swift; path = Immersive/ImmersiveTheme.swift; sourceTree = "<group>"; };
+		C0F1A0000000000000000007 /* ImmersiveLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ImmersiveLibrary.swift; path = Immersive/ImmersiveLibrary.swift; sourceTree = "<group>"; };
+		C0F1A0000000000000000009 /* ImmersiveControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ImmersiveControls.swift; path = Immersive/ImmersiveControls.swift; sourceTree = "<group>"; };
+		C0F1A000000000000000000B /* ImmersiveBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ImmersiveBrowserView.swift; path = Immersive/ImmersiveBrowserView.swift; sourceTree = "<group>"; };
+		C0F1A000000000000000000D /* ImmersiveNowPlayingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ImmersiveNowPlayingView.swift; path = Immersive/ImmersiveNowPlayingView.swift; sourceTree = "<group>"; };
+		C0F1A000000000000000000F /* ImmersiveWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ImmersiveWindowController.swift; path = Immersive/ImmersiveWindowController.swift; sourceTree = "<group>"; };
+		C0F1A0000000000000000012 /* ImmersivePlayerLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ImmersivePlayerLayout.swift; path = Immersive/ImmersivePlayerLayout.swift; sourceTree = "<group>"; };
+		C0F1A0000000000000000014 /* ImmersiveVisualizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ImmersiveVisualizer.swift; path = Immersive/ImmersiveVisualizer.swift; sourceTree = "<group>"; };
+		C0F1A0000000000000000016 /* ImmersiveLyricsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ImmersiveLyricsView.swift; path = Immersive/ImmersiveLyricsView.swift; sourceTree = "<group>"; };
 		835F00D1000000000000001F /* PlaybackButtons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PlaybackButtons.swift; path = Window/PlaybackButtons.swift; sourceTree = "<group>"; };
 		1755E1F60BA0D2B600CA3560 /* PlaylistLoader.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = PlaylistLoader.h; sourceTree = "<group>"; };
 		1755E1F70BA0D2B600CA3560 /* PlaylistLoader.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = PlaylistLoader.m; sourceTree = "<group>"; };
@@ -1377,6 +1395,7 @@
 				8E75752A09F31D5A0080F1EE /* Playlist */,
 				8E07AAEA0AAC90DC00A4B32F /* Preferences */,
 				17DDF6400E0CB6F100A2E4AD /* FileTree */,
+				C0F1A0000000000000000011 /* Immersive */,
 				830C37A227B95E6000E02BB0 /* Equalizer */,
 				17D1B0FE0F63252900694C57 /* InfoInspector */,
 				83B61E2529A8299A00CD0580 /* LyricsWindow */,
@@ -1609,6 +1628,22 @@
 				0A877A7F307074E2000C7A1B /* InfoInspectorView.swift */,
 			);
 			name = InfoInspector;
+			sourceTree = "<group>";
+		};
+		C0F1A0000000000000000011 /* Immersive */ = {
+			isa = PBXGroup;
+			children = (
+				C0F1A0000000000000000005 /* ImmersiveTheme.swift */,
+				C0F1A0000000000000000007 /* ImmersiveLibrary.swift */,
+				C0F1A0000000000000000009 /* ImmersiveControls.swift */,
+				C0F1A000000000000000000B /* ImmersiveBrowserView.swift */,
+				C0F1A000000000000000000D /* ImmersiveNowPlayingView.swift */,
+				C0F1A000000000000000000F /* ImmersiveWindowController.swift */,
+				C0F1A0000000000000000012 /* ImmersivePlayerLayout.swift */,
+				C0F1A0000000000000000014 /* ImmersiveVisualizer.swift */,
+				C0F1A0000000000000000016 /* ImmersiveLyricsView.swift */,
+			);
+			name = Immersive;
 			sourceTree = "<group>";
 		};
 		17DDF6400E0CB6F100A2E4AD /* FileTree */ = {
@@ -3190,6 +3225,15 @@
 				173855FF0E0CC81F00488CD4 /* FileTreeOutlineView.swift in Sources */,
 				C0F1A0000000000000000002 /* FileTreeGridView.swift in Sources */,
 				C0F1A0000000000000000004 /* FolderArtworkLoader.swift in Sources */,
+				C0F1A0000000000000000006 /* ImmersiveTheme.swift in Sources */,
+				C0F1A0000000000000000008 /* ImmersiveLibrary.swift in Sources */,
+				C0F1A000000000000000000A /* ImmersiveControls.swift in Sources */,
+				C0F1A000000000000000000C /* ImmersiveBrowserView.swift in Sources */,
+				C0F1A000000000000000000E /* ImmersiveNowPlayingView.swift in Sources */,
+				C0F1A0000000000000000010 /* ImmersiveWindowController.swift in Sources */,
+				C0F1A0000000000000000013 /* ImmersivePlayerLayout.swift in Sources */,
+				C0F1A0000000000000000015 /* ImmersiveVisualizer.swift in Sources */,
+				C0F1A0000000000000000017 /* ImmersiveLyricsView.swift in Sources */,
 				07D971E60ED1DAA800E7602E /* TagSaver.swift in Sources */,
 				69D7710BD7312F4BEDF23DB3 /* TagEditorWindowController.swift in Sources */,
 				54DF52C071A69E92D207E810 /* TagEditorView.swift in Sources */,

@@ -377,6 +377,10 @@ static BOOL consentLastEnabled = NO;
 
 	[self setToolbarStyle:[[NSUserDefaults standardUserDefaults] boolForKey:@"toolbarStyleFull"]];
 
+	// The immersive mode: its button and menu item, and its window if it was
+	// in use when Cog quit.
+	[[ImmersiveModeController shared] setUpWithAppController:self];
+
 	[self setFloatingMiniWindow:[[NSUserDefaults standardUserDefaults]
 	                            boolForKey:@"floatingMiniWindow"]];
 
@@ -716,7 +720,8 @@ static BOOL consentLastEnabled = NO;
 }
 
 - (BOOL)applicationShouldHandleReopen:(NSApplication *)theApplication hasVisibleWindows:(BOOL)flag {
-	if(flag == NO)
+	// In the immersive mode its window comes back instead.
+	if(flag == NO && ![[ImmersiveModeController shared] handleReopen])
 		[mainWindow makeKeyAndOrderFront:self]; // TODO: do we really need this? We never close the main window.
 
 	for(NSWindow *win in [NSApp windows]) // Maximizing all windows
