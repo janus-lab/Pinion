@@ -161,6 +161,18 @@ final class ImmersivePlayback {
 		playlistController.toggleShuffle(nil)
 	}
 
+	/// Empties the playlist Up Next comes from, as Cog's Remove All does:
+	/// the song playing plays to its end, and nothing follows it. That
+	/// playlist is shown first, when another one is.
+	func clearUpNext() {
+		if let playing = playlistController.playingPlaylist, playing !== playlistController.shownPlaylist {
+			playlistController.show(playing)
+		}
+		playlistController.clear(nil)
+		// Up Next looks again, whichever playlist was emptied.
+		arrangementChanges &+= 1
+	}
+
 	/// Plays `urls` shuffled, from a song picked at random. When the
 	/// playlist will hold only them (it is cleared for them, or holds just
 	/// them already), with Cog's shuffle of all songs, turned on for it, so
@@ -362,6 +374,8 @@ final class ImmersiveNowPlayingView: NSView {
 	private let volumeSlider = ImmersiveSlider()
 	private let upNextField = NSTextField(labelWithString: NSLocalizedString("UP NEXT", comment: "Immersive queue heading"))
 	private let summaryField = NSTextField(labelWithString: "")
+	private let clearButton = ImmersiveTextButton(title: NSLocalizedString("Clear", comment: "Immersive Up Next button clearing the playlist"),
+	                                              toolTip: NSLocalizedString("Clear the playlist. The song playing plays to its end.", comment: "Immersive Up Next clear button tooltip"))
 	private let queueScroll = NSScrollView()
 	private let queueStack = NSStackView()
 	private var queueRows: [ImmersiveQueueRow] = []
@@ -399,7 +413,7 @@ final class ImmersiveNowPlayingView: NSView {
 		for view in [artContainer, titleField, artistButton, albumField, visualizerView, seekSlider, elapsedField, remainingField,
 		             shuffleButton, previousButton, playButton, nextButton, repeatButton,
 		             lyricsButton, volumeLowIcon, volumeSlider, volumeHighIcon, visualizerButton,
-		             upNextField, summaryField, queueScroll, lyricsView] as [NSView] {
+		             upNextField, summaryField, clearButton, queueScroll, lyricsView] as [NSView] {
 			card.addSubview(view)
 		}
 		for view in [titleField, artistButton, albumField] as [NSView] {
@@ -513,6 +527,8 @@ final class ImmersiveNowPlayingView: NSView {
 		summaryField.font = ImmersiveFont.rounded(10.5, .semibold)
 		summaryField.alignment = .right
 		summaryField.lineBreakMode = .byTruncatingHead
+		clearButton.target = self
+		clearButton.action = #selector(clearClicked(_:))
 		queueStack.orientation = .vertical
 		// .leading plus a width constraint per row (see rebuildQueue): .width
 		// only makes the rows as wide as each other, so they shrank to their
@@ -554,7 +570,7 @@ final class ImmersiveNowPlayingView: NSView {
 	}
 
 	private var fadingViews: [NSView] {
-		[visualizerView, upNextField, summaryField, queueScroll, lyricsView]
+		[visualizerView, upNextField, summaryField, clearButton, queueScroll, lyricsView]
 	}
 
 	// MARK: Layout
@@ -744,8 +760,12 @@ final class ImmersiveNowPlayingView: NSView {
 		let header = layout.panelHeader
 		let headingWidth = ceil(upNextField.fittingSize.width)
 		set(upNextField, CGRect(x: header.minX, y: header.minY, width: headingWidth, height: max(header.height, 1)))
+		// Clear's text ends where the header does; its fill goes past it.
+		let clearWidth = clearButton.intrinsicContentSize.width
+		let clearText = clearWidth - 2 * ImmersiveTextButton.margin
+		set(clearButton, CGRect(x: header.maxX - clearWidth + ImmersiveTextButton.margin, y: header.midY - 10, width: clearWidth, height: 20))
 		set(summaryField, CGRect(x: header.minX + headingWidth + 8, y: header.minY,
-		                         width: max(0, header.width - headingWidth - 8), height: max(header.height, 1)))
+		                         width: max(0, header.width - headingWidth - 8 - clearText - 10), height: max(header.height, 1)))
 		set(queueScroll, layout.panelBody)
 		set(lyricsView, layout.panelBody)
 
@@ -753,6 +773,7 @@ final class ImmersiveNowPlayingView: NSView {
 		fade(visualizerView, shown: layout.visualizer.height > 0)
 		fade(upNextField, shown: upNext && header.height > 0)
 		fade(summaryField, shown: upNext && header.height > 0 && !summaryField.stringValue.isEmpty)
+		fade(clearButton, shown: upNext && header.height > 0 && !queueEntries.isEmpty)
 		fade(queueScroll, shown: upNext)
 		fade(lyricsView, shown: layout.panel == .lyrics)
 	}
@@ -835,6 +856,7 @@ final class ImmersiveNowPlayingView: NSView {
 		lyricsView.apply(palette)
 		upNextField.textColor = palette.tertiaryText
 		summaryField.textColor = palette.tertiaryText
+		clearButton.apply(palette)
 		for row in queueRows {
 			row.apply(palette)
 		}
@@ -1105,6 +1127,11 @@ final class ImmersiveNowPlayingView: NSView {
 			row.widthAnchor.constraint(equalTo: queueStack.widthAnchor).isActive = true
 		}
 		updateSummary(playback.upcoming(limit: Int.max))
+		// At once too, as the summary is.
+		let clearShown = currentLayout.panel == .upNext && currentLayout.panelHeader.height > 0 && !entries.isEmpty
+		wanted[ObjectIdentifier(clearButton)] = clearShown
+		clearButton.isHidden = !clearShown
+		clearButton.alphaValue = clearShown ? 1 : 0
 		if !keepingScroll {
 			queueScroll.contentView.scroll(to: .zero)
 			queueScroll.reflectScrolledClipView(queueScroll.contentView)
@@ -1181,6 +1208,11 @@ final class ImmersiveNowPlayingView: NSView {
 	}
 
 	// MARK: Actions
+
+	@objc private func clearClicked(_ sender: Any?) {
+		playback.clearUpNext()
+		refresh()
+	}
 
 	@objc private func artClicked(_ sender: Any?) {
 		onRevealAlbum?()

@@ -1762,6 +1762,17 @@
         }
       }
     },
+    "Clear the playlist. The song playing plays to its end." : {
+      "comment" : "Immersive Up Next clear button tooltip",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vacía la playlist. La canción que suena sigue hasta el final."
+          }
+        }
+      }
+    },
     "Click for the next style; right-click for all of them" : {
       "comment" : "Immersive visualizer tooltip",
       "localizations" : {

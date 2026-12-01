@@ -408,6 +408,79 @@ final class ImmersivePillButton: ImmersiveHoverButton {
 	}
 }
 
+// MARK: - Text button
+
+/// A small text button in a heading's row, such as Up Next's Clear: text in
+/// the accent color, with the faint fill the bare icon buttons light up
+/// with under the pointer.
+final class ImmersiveTextButton: ImmersiveHoverButton {
+	private var palette = ImmersiveThemeManager.shared.palette
+	private let nameField = NSTextField(labelWithString: "")
+
+	init(title: String, toolTip: String?) {
+		super.init(frame: .zero)
+		isBordered = false
+		self.title = ""
+		wantsLayer = true
+		focusRingType = .none
+		setButtonType(.momentaryChange)
+		self.toolTip = toolTip
+		setAccessibilityLabel(title)
+		nameField.stringValue = title
+		nameField.font = ImmersiveFont.rounded(11, .semibold)
+		nameField.translatesAutoresizingMaskIntoConstraints = false
+		addSubview(nameField)
+		NSLayoutConstraint.activate([
+			nameField.centerXAnchor.constraint(equalTo: centerXAnchor),
+			nameField.centerYAnchor.constraint(equalTo: centerYAnchor)
+		])
+		apply(palette)
+	}
+
+	required init?(coder: NSCoder) {
+		fatalError("init(coder:) is not used")
+	}
+
+	/// The text's width and a margin each side for the fill.
+	static let margin: CGFloat = 8
+
+	override var intrinsicContentSize: NSSize {
+		NSSize(width: ceil(nameField.fittingSize.width) + 2 * Self.margin, height: 20)
+	}
+
+	// Clicks on the text are the button's.
+	override func hitTest(_ point: NSPoint) -> NSView? {
+		!isHidden && frame.contains(point) ? self : nil
+	}
+
+	override func layout() {
+		super.layout()
+		layer?.cornerRadius = bounds.height / 2
+	}
+
+	func apply(_ palette: ImmersivePalette) {
+		self.palette = palette
+		nameField.textColor = palette.accent
+		updateFill(animated: false)
+	}
+
+	private func updateFill(animated: Bool) {
+		let lit = hovering && isEnabled
+		immersiveFade(layer, to: (lit ? palette.hover : NSColor.clear).cgColor, duration: animated ? 0.15 : 0)
+	}
+
+	override func hoveringDidChange() {
+		updateFill(animated: true)
+	}
+
+	override func mouseDown(with event: NSEvent) {
+		alphaValue = 0.75
+		super.mouseDown(with: event)
+		alphaValue = 1
+		refreshHovering()
+	}
+}
+
 // MARK: - Search scope
 
 enum ImmersiveSearchScope {
