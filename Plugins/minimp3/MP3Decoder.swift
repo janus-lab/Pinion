@@ -220,6 +220,13 @@ class MP3Decoder: NSObject, CogDecoder {
 			if error != 0 {
 				return false
 			}
+			// A file with no MPEG audio frames in it (empty, cut short, or not
+			// an MP3 at all) opens with no channels and no sample rate; the
+			// divisions below would then trap and take the app down.
+			if decoderEx.info.channels <= 0 || decoderEx.info.hz <= 0 {
+				mp3dec_ex_close(&decoderEx)
+				return false
+			}
 			if foundiTunSMPB {
 				// start_delay is used for seeking, to_skip must be filled for the
 				// first packet decoded and detected_samples will truncate the end padding
@@ -235,7 +242,9 @@ class MP3Decoder: NSObject, CogDecoder {
 				}
 				totalFrames = Int(samples) / Int(decoderEx.info.channels)
 			}
-			bitrate = Int32(Double((fileSize - id3Length) * 8) / (Double(totalFrames) / Double(decoderEx.info.hz)) / 1000.0)
+			let seconds = Double(totalFrames) / Double(decoderEx.info.hz)
+			let kbps = seconds > 0 ? Double((fileSize - id3Length) * 8) / seconds / 1000.0 : 0
+			bitrate = kbps.isFinite ? Int32(clamping: Int(kbps)) : 0
 			if wantsChapter {
 				// The chapter's span, positioned at its start; the first frame
 				// decoded below is the chapter's own.
@@ -320,10 +329,13 @@ class MP3Decoder: NSObject, CogDecoder {
 		      let lastOffset = UInt64(parts[5], radix: 16) else {
 			return
 		}
-		guard tempDuration >= 0,
+		// A length beyond any real file (2^40 samples is most of a year) is
+		// a damaged tag, and would overflow the sums made with it; so would
+		// a tag that claims to be longer than the file.
+		guard tempDuration >= 0, tempDuration <= 1 << 40,
 		      startPad <= 576 * 2 * 32,
 		      endPad <= 576 * 2 * 64,
-		      fileSize != 0, lastOffset < UInt64(fileSize - id3Length) else {
+		      fileSize > id3Length, lastOffset < UInt64(fileSize - id3Length) else {
 			return
 		}
 		if endPad >= 528 + 1 {
