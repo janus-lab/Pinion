@@ -222,7 +222,7 @@ final class ImmersiveLyricsView: NSView {
 		lookupButton.layer?.cornerRadius = 14
 		lookupButton.target = self
 		lookupButton.action = #selector(turnOnLookup(_:))
-		lookupButton.toolTip = NSLocalizedString("Turns on Cog's “Look up missing lyrics on LRCLIB” setting: the song's title, artist, album and length are sent to lrclib.net.",
+		lookupButton.toolTip = NSLocalizedString("Turns on the “Look up missing lyrics on LRCLIB” setting: the song's title, artist, album and length are sent to lrclib.net.",
 		                                         comment: "Immersive lyrics lookup button tooltip")
 		addSubview(lookupButton)
 		messageField.isHidden = true

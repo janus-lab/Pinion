@@ -20,7 +20,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog"
+            "value" : "Pinion"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pinion"
           }
         }
       },
@@ -33,13 +39,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         }
       }
@@ -264,13 +270,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog optionally supports motion tracking headphones for head tracked positional audio, using its own low latency positioning model."
+            "value" : "Pinion optionally supports motion tracking headphones for head tracked positional audio, using its own low latency positioning model."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cog soporta opcionalmente audífonos con seguimiento de movimiento para el audio posicional con seguimiento de cabeza, utilizando su propio modelo de posicionamiento de baja latencia."
+            "value" : "Pinion soporta opcionalmente audífonos con seguimiento de movimiento para el audio posicional con seguimiento de cabeza, utilizando su propio modelo de posicionamiento de baja latencia."
           }
         }
       }

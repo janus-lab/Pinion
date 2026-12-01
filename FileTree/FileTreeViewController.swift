@@ -138,7 +138,7 @@ class FileTreeViewController: NSViewController, NSMenuItemValidation {
 		let item = NSMenuItem(title: NSLocalizedString("Open Here at Startup", comment: "File tree menu item"),
 		                      action: NSSelectorFromString("setAsStartFolder:"), keyEquivalent: "")
 		item.target = menu.items[rootIndex].target
-		item.toolTip = NSLocalizedString("The file browser opens inside this folder when Cog starts. Choose it again to stop.", comment: "File tree menu item tooltip")
+		item.toolTip = NSLocalizedString("The file browser opens inside this folder when Pinion starts. Choose it again to stop.", comment: "File tree menu item tooltip")
 		menu.insertItem(item, at: rootIndex + 1)
 	}
 

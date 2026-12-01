@@ -1133,7 +1133,7 @@ final class ImmersiveWindowController: NSWindowController, NSWindowDelegate, NSS
 			                Self.number(snapshot.tracks.count), Self.number(snapshot.albums.count))
 		}
 		if library.skippedCount > 0 {
-			rail.toolTip = String(format: NSLocalizedString("%ld files stop Cog when their tags are read, and are listed by name. They are in %@.", comment: "Immersive skipped files"),
+			rail.toolTip = String(format: NSLocalizedString("%ld files stop Pinion when their tags are read, and are listed by name. They are in %@.", comment: "Immersive skipped files"),
 			                      library.skippedCount, ImmersiveLibrary.skippedURL?.path ?? "")
 		} else {
 			rail.toolTip = nil

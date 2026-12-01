@@ -10,7 +10,7 @@ on:
 
 jobs:
   build:
-    name: Build Universal Cog.app
+    name: Build Universal Pinion.app
     runs-on: [self-hosted, macOS]
     env:
       XCODE_DERIVEDDATA_PATH: build
@@ -45,7 +45,7 @@ jobs:
           --sequesterRsrc
           --keepParent
           --zlibCompressionLevel 9
-          $XCODE_DERIVEDDATA_PATH/Build/Products/Debug/Cog.app
+          $XCODE_DERIVEDDATA_PATH/Build/Products/Debug/Pinion.app
           $XCODE_DERIVEDDATA_PATH/Cog.zip
       - name: Upload Artifact
         uses: actions/upload-artifact@v6

@@ -510,13 +510,13 @@
         }
       }
     },
-    "%ld files stop Cog when their tags are read, and are listed by name. They are in %@." : {
+    "%ld files stop Pinion when their tags are read, and are listed by name. They are in %@." : {
       "comment" : "Immersive skipped files",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%ld archivos detienen Cog al leer sus etiquetas y se muestran por su nombre. Están en %@."
+            "value" : "%ld archivos detienen Pinion al leer sus etiquetas y se muestran por su nombre. Están en %@."
           }
         }
       }
@@ -811,13 +811,13 @@
         }
       }
     },
-    "About Cog" : {
+    "About Pinion" : {
       "comment" : "About window title",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Acerca de Cog"
+            "value" : "Acerca de Pinion"
           }
         }
       }
@@ -1336,6 +1336,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Barras"
+          }
+        }
+      }
+    },
+    "Based on Cog" : {
+      "comment" : "About window: the app this fork builds on",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basado en Cog"
           }
         }
       }
@@ -1957,13 +1968,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         }
       }
@@ -3512,13 +3523,13 @@
         }
       }
     },
-    "Folders opens inside this folder, here and in the classic view when Cog starts. Choose it again to stop." : {
+    "Folders opens inside this folder, here and in the classic view when Pinion starts. Choose it again to stop." : {
       "comment" : "Immersive folder menu tooltip",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Carpetas se abre en esta carpeta, aquí y en la vista clásica, al iniciar Cog. Elígelo de nuevo para dejar de hacerlo."
+            "value" : "Carpetas se abre en esta carpeta, aquí y en la vista clásica, al iniciar Pinion. Elígelo de nuevo para dejar de hacerlo."
           }
         }
       }
@@ -8496,13 +8507,13 @@
         }
       }
     },
-    "The file browser opens inside this folder when Cog starts. Choose it again to stop." : {
+    "The file browser opens inside this folder when Pinion starts. Choose it again to stop." : {
       "comment" : "File tree menu item tooltip",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El explorador de archivos se abre en esta carpeta al iniciar Cog. Elígelo de nuevo para dejar de hacerlo."
+            "value" : "El explorador de archivos se abre en esta carpeta al iniciar Pinion. Elígelo de nuevo para dejar de hacerlo."
           }
         }
       }
@@ -9031,13 +9042,13 @@
         }
       }
     },
-    "Turns on Cog's “Look up missing lyrics on LRCLIB” setting: the song's title, artist, album and length are sent to lrclib.net." : {
+    "Turns on the “Look up missing lyrics on LRCLIB” setting: the song's title, artist, album and length are sent to lrclib.net." : {
       "comment" : "Immersive lyrics lookup button tooltip",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activa la opción de Cog “Buscar en LRCLIB las letras que falten”: el título, el artista, el álbum y la duración de la canción se envían a lrclib.net."
+            "value" : "Activa la opción “Buscar en LRCLIB las letras que falten”: el título, el artista, el álbum y la duración de la canción se envían a lrclib.net."
           }
         }
       }

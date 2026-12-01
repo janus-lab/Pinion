@@ -14,7 +14,7 @@
         </customObject>
         <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
         <customObject id="-3" userLabel="Application" customClass="NSObject"/>
-        <window title="Cog" allowsToolTipsWhenApplicationIsInactive="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="Cog" animationBehavior="default" tabbingMode="disallowed" toolbarStyle="unified" id="21" userLabel="Window" customClass="MainWindow">
+        <window title="Pinion" allowsToolTipsWhenApplicationIsInactive="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="Cog" animationBehavior="default" tabbingMode="disallowed" toolbarStyle="unified" id="21" userLabel="Window" customClass="MainWindow">
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES" resizable="YES"/>
             <windowCollectionBehavior key="collectionBehavior" fullScreenPrimary="YES"/>
             <rect key="contentRect" x="331" y="367" width="1281" height="400"/>
@@ -1358,9 +1358,9 @@
             <connections>
                 <binding destination="1897" name="title" keyPath="content.display" id="1903">
                     <dictionary key="options">
-                        <string key="NSNoSelectionPlaceholder">Cog</string>
-                        <string key="NSNotApplicablePlaceholder">Cog</string>
-                        <string key="NSNullPlaceholder">Cog</string>
+                        <string key="NSNoSelectionPlaceholder">Pinion</string>
+                        <string key="NSNotApplicablePlaceholder">Pinion</string>
+                        <string key="NSNullPlaceholder">Pinion</string>
                     </dictionary>
                 </binding>
                 <outlet property="delegate" destination="226" id="481"/>
@@ -1374,7 +1374,7 @@
             </connections>
             <point key="canvasLocation" x="270.5" y="131"/>
         </window>
-        <window title="Cog" separatorStyle="none" allowsToolTipsWhenApplicationIsInactive="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="Mini Window" animationBehavior="default" toolbarStyle="unified" id="2234" userLabel="Mini Window (Window)" customClass="MiniWindow">
+        <window title="Pinion" separatorStyle="none" allowsToolTipsWhenApplicationIsInactive="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="Mini Window" animationBehavior="default" toolbarStyle="unified" id="2234" userLabel="Mini Window (Window)" customClass="MiniWindow">
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES" resizable="YES"/>
             <rect key="contentRect" x="192" y="547" width="581" height="0.0"/>
             <rect key="screenRect" x="0.0" y="0.0" width="1920" height="1050"/>
@@ -1647,9 +1647,9 @@
             <connections>
                 <binding destination="1897" name="title" keyPath="content.display" id="2374">
                     <dictionary key="options">
-                        <string key="NSNoSelectionPlaceholder">Cog</string>
-                        <string key="NSNotApplicablePlaceholder">Cog</string>
-                        <string key="NSNullPlaceholder">Cog</string>
+                        <string key="NSNoSelectionPlaceholder">Pinion</string>
+                        <string key="NSNotApplicablePlaceholder">Pinion</string>
+                        <string key="NSNullPlaceholder">Pinion</string>
                     </dictionary>
                 </binding>
                 <outlet property="miniToolbar" destination="2222" id="Up2-7z-HqA"/>
@@ -1658,7 +1658,7 @@
             </connections>
             <point key="canvasLocation" x="15.5" y="444"/>
         </window>
-        <window title="Cog" separatorStyle="none" allowsToolTipsWhenApplicationIsInactive="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="Mini Plus Window" animationBehavior="default" toolbarStyle="unified" titleVisibility="hidden" id="3100" userLabel="Mini Plus Window (Window)" customClass="MiniPlayerPlusWindow">
+        <window title="Pinion" separatorStyle="none" allowsToolTipsWhenApplicationIsInactive="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="Mini Plus Window" animationBehavior="default" toolbarStyle="unified" titleVisibility="hidden" id="3100" userLabel="Mini Plus Window (Window)" customClass="MiniPlayerPlusWindow">
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES" resizable="YES"/>
             <rect key="contentRect" x="200" y="300" width="360" height="500"/>
             <rect key="screenRect" x="0.0" y="0.0" width="1920" height="1050"/>
@@ -1839,16 +1839,16 @@
         </window>
         <menu title="MainMenu" systemMenu="main" id="29" userLabel="MainMenu">
             <items>
-                <menuItem title="Cog" id="56">
-                    <menu key="submenu" title="Cog" systemMenu="apple" id="57">
+                <menuItem title="Pinion" id="56">
+                    <menu key="submenu" title="Pinion" systemMenu="apple" id="57">
                         <items>
-                            <menuItem title="About Cog" secondaryImage="info.circle" catalog="system" id="58">
+                            <menuItem title="About Pinion" secondaryImage="info.circle" catalog="system" id="58">
                                 <modifierMask key="keyEquivalentModifierMask"/>
                                 <connections>
                                     <action selector="showWindow:" target="Hd4-Wy-Rfl" id="xfd-8T-SL4"/>
                                 </connections>
                             </menuItem>
-                            <menuItem title="Cog Details…" alternate="YES" secondaryImage="info.circle" catalog="system" id="cDt-aL-0x1">
+                            <menuItem title="Pinion Details…" alternate="YES" secondaryImage="info.circle" catalog="system" id="cDt-aL-0x1">
                                 <modifierMask key="keyEquivalentModifierMask" option="YES"/>
                                 <connections>
                                     <action selector="showDetails:" target="Hd4-Wy-Rfl" id="cDt-aC-0x2"/>
@@ -1886,7 +1886,7 @@
                             <menuItem isSeparatorItem="YES" id="144">
                                 <modifierMask key="keyEquivalentModifierMask" command="YES"/>
                             </menuItem>
-                            <menuItem title="Hide Cog" keyEquivalent="h" id="134">
+                            <menuItem title="Hide Pinion" keyEquivalent="h" id="134">
                                 <connections>
                                     <action selector="hide:" target="-2" id="152"/>
                                 </connections>
@@ -1905,7 +1905,7 @@
                             <menuItem isSeparatorItem="YES" id="149">
                                 <modifierMask key="keyEquivalentModifierMask" command="YES"/>
                             </menuItem>
-                            <menuItem title="Quit Cog" keyEquivalent="q" id="136">
+                            <menuItem title="Quit Pinion" keyEquivalent="q" id="136">
                                 <connections>
                                     <action selector="terminate:" target="-2" id="139"/>
                                 </connections>
@@ -2609,7 +2609,7 @@ Gw
                             <menuItem isSeparatorItem="YES" id="1642">
                                 <modifierMask key="keyEquivalentModifierMask" command="YES"/>
                             </menuItem>
-                            <menuItem title="Cog" keyEquivalent="1" id="702">
+                            <menuItem title="Pinion" keyEquivalent="1" id="702">
                                 <connections>
                                     <action selector="makeKeyAndOrderFront:" target="21" id="704"/>
                                 </connections>
@@ -2628,7 +2628,7 @@ Gw
                 <menuItem title="Help" id="103">
                     <menu key="submenu" title="Help" id="106">
                         <items>
-                            <menuItem title="Cog Help" keyEquivalent="?" id="111">
+                            <menuItem title="Pinion Help" keyEquivalent="?" id="111">
                                 <connections>
                                     <action selector="showHelp:" target="-1" id="122"/>
                                 </connections>

@@ -8,13 +8,13 @@
 import Cocoa
 import SwiftUI
 
-/// One window with two faces. MainMenu.xib sends "About Cog" to
+/// One window with two faces. MainMenu.xib sends "About Pinion" to
 /// `showWindow(_:)` for the card, and that item's Option alternate to
 /// `showDetails(_:)`.
 class AboutWindowController: NSWindowController, NSWindowDelegate {
 	private let model = AboutModel()
 
-	static let cardSize = NSSize(width: 320, height: 420)
+	static let cardSize = NSSize(width: 320, height: 440)
 	static let detailsMinSize = NSSize(width: 640, height: 420)
 	/// The details face keeps the size it was last given, for as long as
 	/// the app runs.
@@ -36,7 +36,7 @@ class AboutWindowController: NSWindowController, NSWindowDelegate {
 			defer: false
 		)
 		window.contentViewController = hostingController
-		window.title = NSLocalizedString("About Cog", comment: "About window title")
+		window.title = NSLocalizedString("About Pinion", comment: "About window title")
 		window.isReleasedWhenClosed = false
 		// The details face is resizable, but it neither zooms nor goes full
 		// screen.

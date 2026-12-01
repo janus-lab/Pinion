@@ -92,19 +92,19 @@
       }
     },
     "111.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Cog Help\"; ObjectID = \"111\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Pinion Help\"; ObjectID = \"111\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog Help"
+            "value" : "Pinion Help"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ayuda de Cog"
+            "value" : "Ayuda de Pinion"
           }
         }
       }
@@ -308,19 +308,19 @@
       }
     },
     "134.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Hide Cog\"; ObjectID = \"134\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Hide Pinion\"; ObjectID = \"134\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Hide Cog"
+            "value" : "Hide Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ocultar Cog"
+            "value" : "Ocultar Pinion"
           }
         }
       }
@@ -416,19 +416,19 @@
       }
     },
     "136.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Quit Cog\"; ObjectID = \"136\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Quit Pinion\"; ObjectID = \"136\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Quit Cog"
+            "value" : "Quit Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salir de Cog"
+            "value" : "Salir de Pinion"
           }
         }
       }
@@ -2012,55 +2012,55 @@
       }
     },
     "1903.ibShadowedIsNilPlaceholder" : {
-      "comment" : "Class = \"CocoaBindingsConnection\"; ibShadowedIsNilPlaceholder = \"Cog\"; ObjectID = \"1903\";",
+      "comment" : "Class = \"CocoaBindingsConnection\"; ibShadowedIsNilPlaceholder = \"Pinion\"; ObjectID = \"1903\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         }
       }
     },
     "1903.ibShadowedNoSelectionPlaceholder" : {
-      "comment" : "Class = \"CocoaBindingsConnection\"; ibShadowedNoSelectionPlaceholder = \"Cog\"; ObjectID = \"1903\";",
+      "comment" : "Class = \"CocoaBindingsConnection\"; ibShadowedNoSelectionPlaceholder = \"Pinion\"; ObjectID = \"1903\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         }
       }
     },
     "1903.ibShadowedNotApplicablePlaceholder" : {
-      "comment" : "Class = \"CocoaBindingsConnection\"; ibShadowedNotApplicablePlaceholder = \"Cog\"; ObjectID = \"1903\";",
+      "comment" : "Class = \"CocoaBindingsConnection\"; ibShadowedNotApplicablePlaceholder = \"Pinion\"; ObjectID = \"1903\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         }
       }
@@ -2300,19 +2300,19 @@
       }
     },
     "21.title" : {
-      "comment" : "Class = \"NSWindow\"; title = \"Cog\"; ObjectID = \"21\";",
+      "comment" : "Class = \"NSWindow\"; title = \"Pinion\"; ObjectID = \"21\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         }
       }
@@ -2354,19 +2354,19 @@
       }
     },
     "2234.title" : {
-      "comment" : "Class = \"NSWindow\"; title = \"Cog\"; ObjectID = \"2234\";",
+      "comment" : "Class = \"NSWindow\"; title = \"Pinion\"; ObjectID = \"2234\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         }
       }
@@ -2708,55 +2708,55 @@
       }
     },
     "2374.ibShadowedIsNilPlaceholder" : {
-      "comment" : "Class = \"CocoaBindingsConnection\"; ibShadowedIsNilPlaceholder = \"Cog\"; ObjectID = \"2374\";",
+      "comment" : "Class = \"CocoaBindingsConnection\"; ibShadowedIsNilPlaceholder = \"Pinion\"; ObjectID = \"2374\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         }
       }
     },
     "2374.ibShadowedNoSelectionPlaceholder" : {
-      "comment" : "Class = \"CocoaBindingsConnection\"; ibShadowedNoSelectionPlaceholder = \"Cog\"; ObjectID = \"2374\";",
+      "comment" : "Class = \"CocoaBindingsConnection\"; ibShadowedNoSelectionPlaceholder = \"Pinion\"; ObjectID = \"2374\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         }
       }
     },
     "2374.ibShadowedNotApplicablePlaceholder" : {
-      "comment" : "Class = \"CocoaBindingsConnection\"; ibShadowedNotApplicablePlaceholder = \"Cog\"; ObjectID = \"2374\";",
+      "comment" : "Class = \"CocoaBindingsConnection\"; ibShadowedNotApplicablePlaceholder = \"Pinion\"; ObjectID = \"2374\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         }
       }
@@ -3248,13 +3248,13 @@
       }
     },
     "3100.title" : {
-      "comment" : "Class = \"NSWindow\"; title = \"Cog\"; ObjectID = \"3100\";",
+      "comment" : "Class = \"NSWindow\"; title = \"Pinion\"; ObjectID = \"3100\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         }
       },
@@ -4011,55 +4011,55 @@
       }
     },
     "56.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Cog\"; ObjectID = \"56\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Pinion\"; ObjectID = \"56\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         }
       }
     },
     "57.title" : {
-      "comment" : "Class = \"NSMenu\"; title = \"Cog\"; ObjectID = \"57\";",
+      "comment" : "Class = \"NSMenu\"; title = \"Pinion\"; ObjectID = \"57\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         }
       }
     },
     "58.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"About Cog\"; ObjectID = \"58\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"About Pinion\"; ObjectID = \"58\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "About Cog"
+            "value" : "About Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Acerca de Cog"
+            "value" : "Acerca de Pinion"
           }
         }
       }
@@ -4101,19 +4101,19 @@
       }
     },
     "702.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Cog\"; ObjectID = \"702\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Pinion\"; ObjectID = \"702\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cog"
+            "value" : "Pinion"
           }
         }
       }
@@ -4442,19 +4442,19 @@
       }
     },
     "cDt-aL-0x1.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Cog Details…\"; ObjectID = \"cDt-aL-0x1\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Pinion Details…\"; ObjectID = \"cDt-aL-0x1\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Cog Details…"
+            "value" : "Pinion Details…"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Detalles de Cog…"
+            "value" : "Detalles de Pinion…"
           }
         }
       }

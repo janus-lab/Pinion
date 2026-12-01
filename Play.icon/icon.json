@@ -70,6 +70,21 @@
           "hidden" : false,
           "image-name" : "Ellipse 2.svg",
           "name" : "Ellipse 2"
+        },
+        {
+          "blend-mode" : "normal",
+          "fill-specializations" : [
+            {
+              "appearance" : "tinted",
+              "value" : {
+                "solid" : "gray:0.71038,1.00000"
+              }
+            }
+          ],
+          "glass" : true,
+          "hidden" : false,
+          "image-name" : "PinionHub.svg",
+          "name" : "Pinion Hub"
         }
       ],
       "lighting" : "individual",
@@ -117,6 +132,18 @@
           ],
           "image-name" : "Cog 2.svg",
           "name" : "Cog 2"
+        },
+        {
+          "fill-specializations" : [
+            {
+              "appearance" : "tinted",
+              "value" : {
+                "solid" : "gray:0.40376,1.00000"
+              }
+            }
+          ],
+          "image-name" : "Pinion.svg",
+          "name" : "Pinion"
         }
       ],
       "lighting" : "individual",

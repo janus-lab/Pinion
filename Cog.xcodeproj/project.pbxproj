@@ -1011,7 +1011,7 @@
 		835F00D1000000000000001F /* PlaybackButtons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PlaybackButtons.swift; path = Window/PlaybackButtons.swift; sourceTree = "<group>"; };
 		1755E1F60BA0D2B600CA3560 /* PlaylistLoader.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = PlaylistLoader.h; sourceTree = "<group>"; };
 		1755E1F70BA0D2B600CA3560 /* PlaylistLoader.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = PlaylistLoader.m; sourceTree = "<group>"; };
-		1770424E0B8BC41800B86321 /* Cog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Cog.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1770424E0B8BC41800B86321 /* Pinion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pinion.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		177042970B8BC53600B86321 /* AppController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = AppController.h; sourceTree = "<group>"; };
 		177042980B8BC53600B86321 /* AppController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = AppController.m; sourceTree = "<group>"; };
 		177042990B8BC53600B86321 /* PlaybackController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = PlaybackController.h; sourceTree = "<group>"; };
@@ -1736,7 +1736,7 @@
 		19C28FACFE9D520D11CA2CBB /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				1770424E0B8BC41800B86321 /* Cog.app */,
+				1770424E0B8BC41800B86321 /* Pinion.app */,
 				CEC0CAFE000000000000F001 /* CogRemoteControl.framework */,
 				CEC0CAFE000000000000F301 /* cog-mcp */,
 				0A5F597A30969DDA009EB363 /* CogQuickLook.appex */,
@@ -2458,7 +2458,7 @@
 			);
 			productInstallPath = /Applications;
 			productName = Cog;
-			productReference = 1770424E0B8BC41800B86321 /* Cog.app */;
+			productReference = 1770424E0B8BC41800B86321 /* Pinion.app */;
 			productType = "com.apple.product-type.application";
 		};
 		CEC0CAFE000000000000A001 /* CogRemoteControl */ = {
@@ -3091,7 +3091,7 @@
 			inputFileListPaths = (
 			);
 			inputPaths = (
-				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${EXECUTABLE_NAME}",
 			);
 			name = "Run Sentry symbol upload";
 			outputFileListPaths = (
@@ -3621,7 +3621,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = CogQuickLook/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Cog;
+				INFOPLIST_KEY_CFBundleDisplayName = Pinion;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -3673,7 +3673,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = CogQuickLook/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Cog;
+				INFOPLIST_KEY_CFBundleDisplayName = Pinion;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -3723,7 +3723,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = CogQuickLook/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Cog;
+				INFOPLIST_KEY_CFBundleDisplayName = Pinion;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -3785,7 +3785,7 @@
 				IBC_COMPILER_USE_NIBKEYEDARCHIVER_FOR_MACOS = YES;
 				IBSC_COMPILER_USE_NIBKEYEDARCHIVER_FOR_MACOS = YES;
 				INFOPLIST_FILE = Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Cog;
+				INFOPLIST_KEY_CFBundleDisplayName = Pinion;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
 				INSTALL_PATH = /Applications;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -3818,7 +3818,8 @@
 					dynamic_lookup,
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = org.cogx.cog;
-				PRODUCT_NAME = Cog;
+				PRODUCT_MODULE_NAME = Cog;
+				PRODUCT_NAME = Pinion;
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				REGISTER_APP_GROUPS = YES;
 				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
@@ -3870,7 +3871,7 @@
 				IBC_COMPILER_USE_NIBKEYEDARCHIVER_FOR_MACOS = YES;
 				IBSC_COMPILER_USE_NIBKEYEDARCHIVER_FOR_MACOS = YES;
 				INFOPLIST_FILE = Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Cog;
+				INFOPLIST_KEY_CFBundleDisplayName = Pinion;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
 				INSTALL_PATH = /Applications;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -3903,7 +3904,8 @@
 					dynamic_lookup,
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = org.cogx.cog;
-				PRODUCT_NAME = Cog;
+				PRODUCT_MODULE_NAME = Cog;
+				PRODUCT_NAME = Pinion;
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				REGISTER_APP_GROUPS = YES;
 				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
@@ -4050,7 +4052,7 @@
 				IBC_COMPILER_USE_NIBKEYEDARCHIVER_FOR_MACOS = YES;
 				IBSC_COMPILER_USE_NIBKEYEDARCHIVER_FOR_MACOS = YES;
 				INFOPLIST_FILE = Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Cog;
+				INFOPLIST_KEY_CFBundleDisplayName = Pinion;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
 				INSTALL_PATH = /Applications;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -4083,7 +4085,8 @@
 					dynamic_lookup,
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = org.cogx.cog;
-				PRODUCT_NAME = Cog;
+				PRODUCT_MODULE_NAME = Cog;
+				PRODUCT_NAME = Pinion;
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				REGISTER_APP_GROUPS = YES;
 				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;

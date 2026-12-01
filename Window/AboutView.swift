@@ -7,7 +7,7 @@
 
 import SwiftUI
 
-/// The About window's two faces: "About Cog" shows the card, and its Option
+/// The About window's two faces: "About Pinion" shows the card, and its Option
 /// alternate in the application menu shows the details.
 enum AboutMode {
 	case card
@@ -140,6 +140,10 @@ struct AboutCardView: View {
 
 			Text(verbatim: info.name)
 				.font(.system(size: 30, weight: .bold))
+
+			// This build is a fork: say whose app it builds on.
+			Text("Based on Cog", comment: "About window: the app this fork builds on")
+				.foregroundColor(.secondary)
 
 			AboutVersionLabel()
 

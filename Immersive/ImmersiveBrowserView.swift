@@ -1082,7 +1082,7 @@ final class ImmersiveBrowserView: NSView, NSCollectionViewDataSource, NSCollecti
 			start.target = self
 			start.representedObject = folder
 			start.state = FileTreeStartFolder.isStartFolder(folder) ? .on : .off
-			start.toolTip = NSLocalizedString("Folders opens inside this folder, here and in the classic view when Cog starts. Choose it again to stop.", comment: "Immersive folder menu tooltip")
+			start.toolTip = NSLocalizedString("Folders opens inside this folder, here and in the classic view when Pinion starts. Choose it again to stop.", comment: "Immersive folder menu tooltip")
 			menu.addItem(start)
 			let finder = NSMenuItem(title: NSLocalizedString("Show in Finder", comment: "Immersive folder menu"), action: #selector(showInFinder(_:)), keyEquivalent: "")
 			finder.target = self
