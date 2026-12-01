@@ -12,6 +12,10 @@ around albums and their covers, in the manner of Android players such as
 Poweramp. Open an album, press play, and leave the
 playlist to Pinion.
 
+<p align="center">
+  <img src="brand/screenshots/pinion-library.jpg" alt="Pinion's immersive mode: the library's artists as a grid of covers, beside the player with the playing album's cover and Up Next" width="800">
+</p>
+
 ## Installing
 
 Download `Pinion-1.0.0.dmg` from
@@ -41,6 +45,10 @@ Intel.
 - **Light on memory and battery.** Covers are read at the size they are
   shown and let go out of view, and the library window is freed a minute
   after you leave it.
+
+<p align="center">
+  <img src="brand/screenshots/pinion-album-and-player.jpg" alt="An album's page with its songs, beside the player showing synced lyrics, and the compact player window" width="800">
+</p>
 
 Playing goes through Cog's playlist, so Cog's "When opening files"
 setting applies. The first time immersive mode opens, Pinion offers to

@@ -11,6 +11,20 @@ pip install pillow resvg-py fonttools
 python3 Scripts/brand-kit.py
 ```
 
+## Screenshots
+
+`Scripts/frame-screenshots.py` frames screenshots of Pinion on the kit's
+background, for the readme and the social preview. Take each with
+`screencapture -iW name.png` and a click on Pinion's window, then:
+
+```sh
+python3 Scripts/frame-screenshots.py library.png album.png player.png
+```
+
+The first is immersive mode's library with the player and Up Next, the
+second an album's page with lyrics, the third the compact player. The
+screenshots stay out of the repository; the framed JPEGs go in.
+
 ## The mark
 
 Pinion's icon is Cog's: a gray gear around a sunlit ball with a play
@@ -25,7 +39,9 @@ works with Cog's engine.
 | `pinion-wordmark-on-light.svg`/`.png`, `…-on-dark` | "Pinion", set in Nunito ExtraBold |
 | `pinion-lockup-on-light.svg`/`.png`, `…-on-dark` | The icon and the wordmark side by side |
 | `pinion-banner-light.png`, `pinion-banner-dark.png` | The readme's header |
-| `social-preview.png` | GitHub's social preview (Settings → General → Social preview) |
+| `social-preview-screenshot.jpg` | GitHub's social preview (Settings → General → Social preview), with a screenshot |
+| `social-preview.png` | The same without a screenshot |
+| `screenshots/` | The readme's screenshots, framed |
 | `dmg/background.png`, `dmg/background@2x.png` | The disk image's window, used by `Scripts/make-dmg.sh` |
 
 The icon here is drawn flat, from the layers. On macOS 26 and later, the
