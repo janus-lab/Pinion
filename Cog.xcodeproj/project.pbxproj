@@ -57,6 +57,8 @@
 		835F00D10000000000000038 /* DockIconController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 835F00D10000000000000037 /* DockIconController.swift */; };
 		835F00D1000000000000003D /* NSString+CogSort.swift in Sources */ = {isa = PBXBuildFile; fileRef = 835F00D1000000000000003C /* NSString+CogSort.swift */; };
 		173855FF0E0CC81F00488CD4 /* FileTreeOutlineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 173855FE0E0CC81F00488CD4 /* FileTreeOutlineView.swift */; };
+		C0F1A0000000000000000002 /* FileTreeGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F1A0000000000000000001 /* FileTreeGridView.swift */; };
+		C0F1A0000000000000000004 /* FolderArtworkLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F1A0000000000000000003 /* FolderArtworkLoader.swift */; };
 		835F00D10000000000000020 /* PlaybackButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 835F00D1000000000000001F /* PlaybackButtons.swift */; };
 		1755E1F90BA0D2B600CA3560 /* PlaylistLoader.m in Sources */ = {isa = PBXBuildFile; fileRef = 1755E1F70BA0D2B600CA3560 /* PlaylistLoader.m */; };
 		1770429C0B8BC53600B86321 /* AppController.m in Sources */ = {isa = PBXBuildFile; fileRef = 177042980B8BC53600B86321 /* AppController.m */; };
@@ -986,6 +988,8 @@
 		835F00D10000000000000037 /* DockIconController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockIconController.swift; sourceTree = "<group>"; };
 		835F00D1000000000000003C /* NSString+CogSort.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NSString+CogSort.swift"; sourceTree = "<group>"; };
 		173855FE0E0CC81F00488CD4 /* FileTreeOutlineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FileTreeOutlineView.swift; path = FileTree/FileTreeOutlineView.swift; sourceTree = "<group>"; };
+		C0F1A0000000000000000001 /* FileTreeGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FileTreeGridView.swift; path = FileTree/FileTreeGridView.swift; sourceTree = "<group>"; };
+		C0F1A0000000000000000003 /* FolderArtworkLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FolderArtworkLoader.swift; path = FileTree/FolderArtworkLoader.swift; sourceTree = "<group>"; };
 		835F00D1000000000000001F /* PlaybackButtons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PlaybackButtons.swift; path = Window/PlaybackButtons.swift; sourceTree = "<group>"; };
 		1755E1F60BA0D2B600CA3560 /* PlaylistLoader.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = PlaylistLoader.h; sourceTree = "<group>"; };
 		1755E1F70BA0D2B600CA3560 /* PlaylistLoader.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = PlaylistLoader.m; sourceTree = "<group>"; };
@@ -1613,6 +1617,8 @@
 				1784560E0F631E24007E8021 /* FileTreeViewController.swift */,
 				179D03150E0CB2500064A77A /* FileTreeController.swift */,
 				173855FE0E0CC81F00488CD4 /* FileTreeOutlineView.swift */,
+				C0F1A0000000000000000001 /* FileTreeGridView.swift */,
+				C0F1A0000000000000000003 /* FolderArtworkLoader.swift */,
 				179D03130E0CB2500064A77A /* FileTreeDataSource.swift */,
 				179D03090E0CB2500064A77A /* ContainedNode.swift */,
 				179D030B0E0CB2500064A77A /* ContainerNode.swift */,
@@ -3182,6 +3188,8 @@
 				179D03280E0CB2500064A77A /* SmartFolderNode.swift in Sources */,
 				8366CB2F2E85E2FB007DB8D2 /* Shaders.metal in Sources */,
 				173855FF0E0CC81F00488CD4 /* FileTreeOutlineView.swift in Sources */,
+				C0F1A0000000000000000002 /* FileTreeGridView.swift in Sources */,
+				C0F1A0000000000000000004 /* FolderArtworkLoader.swift in Sources */,
 				07D971E60ED1DAA800E7602E /* TagSaver.swift in Sources */,
 				69D7710BD7312F4BEDF23DB3 /* TagEditorWindowController.swift in Sources */,
 				54DF52C071A69E92D207E810 /* TagEditorView.swift in Sources */,

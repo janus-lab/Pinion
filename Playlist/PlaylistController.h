@@ -118,6 +118,9 @@ extern NSPersistentContainer *kPersistentContainer __attribute__((swift_attr("no
 // Event inlets:
 - (void)willInsertURLs:(NSArray *_Nullable)urls origin:(URLOrigin)origin playlist:(Playlist *_Nullable)playlist;
 - (void)didInsertURLs:(NSArray *_Nullable)urls origin:(URLOrigin)origin;
+// As above; when playback starts, it starts at the entry for `startURL`
+// (matched by path) instead of the first one added.
+- (void)didInsertURLs:(NSArray *_Nullable)urls origin:(URLOrigin)origin startingAt:(NSURL *_Nullable)startURL;
 
 // Asynchronous event handler, called as the user acts: the URLs load in the
 // background, into the playlist given as "playlist" or the one shown now,

@@ -1981,9 +1981,12 @@ static inline void dispatch_sync_reentrant(dispatch_queue_t queue, dispatch_bloc
 		[self willInsertURLs:entries origin:origin playlist:playlist];
 	});
 
+	// Optional: the song to start at, for "play this album from this song".
+	NSURL *startURL = [input objectForKey:@"startURL"];
+
 	NSArray *urlsAccepted = [playlistLoader insertURLs:entries atIndex:row sort:sort intoPlaylist:playlist];
 	dispatch_sync_reentrant(dispatch_get_main_queue(), ^{
-		[self didInsertURLs:urlsAccepted origin:origin];
+		[self didInsertURLs:urlsAccepted origin:origin startingAt:startURL];
 	});
 }
 
@@ -2110,6 +2113,10 @@ static BOOL playlistIsLive(Playlist *playlist) {
 }
 
 - (void)didInsertURLs:(NSArray *)urls origin:(URLOrigin)origin {
+	[self didInsertURLs:urls origin:origin startingAt:nil];
+}
+
+- (void)didInsertURLs:(NSArray *)urls origin:(URLOrigin)origin startingAt:(NSURL *)startURL {
 	if(![urls count]) return;
 
 	NSArray *nsurls = [urls valueForKey:@"url"];
@@ -2142,6 +2149,15 @@ static BOOL playlistIsLive(Playlist *playlist) {
 	// Auto start playback
 	if(shouldPlay && [[self content] count] > 0) {
 		PlaylistEntry *first = urls[0];
+		if(startURL) {
+			NSString *startPath = [[startURL URLByStandardizingPath] path];
+			for(PlaylistEntry *entry in urls) {
+				if([[[[entry url] URLByStandardizingPath] path] isEqualToString:startPath]) {
+					first = entry;
+					break;
+				}
+			}
+		}
 		// Shuffle goes on from the entry played. The order made as the
 		// entries went in started from the one playing before, which left
 		// this one anywhere in it, and what came before it unplayed.

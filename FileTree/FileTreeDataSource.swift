@@ -33,6 +33,8 @@ class FileTreeDataSource: NSObject, NSOutlineViewDataSource, NSSearchFieldDelega
 	@IBOutlet weak var pathControl: NSPathControl?
 	@IBOutlet weak var watcher: PathWatcher?
 	weak var searchField: NSSearchField?
+	/// The grid view, kept up to date alongside the outline view.
+	weak var gridView: FileTreeGridView?
 
 	nonisolated(unsafe) private static let observationContext = UnsafeMutableRawPointer.allocate(byteCount: 1, alignment: 1)
 
@@ -54,6 +56,7 @@ class FileTreeDataSource: NSObject, NSOutlineViewDataSource, NSSearchFieldDelega
 			if newValue?.isEmpty != false {
 				filteredNodes = nil
 				outlineView?.reloadData()
+				gridView?.searchDidChange()
 			} else if let newValue {
 				performSearch(with: newValue)
 			}
@@ -81,7 +84,24 @@ class FileTreeDataSource: NSObject, NSOutlineViewDataSource, NSSearchFieldDelega
 			if let rootNode {
 				reloadPathNode(rootNode)
 			}
+			gridView?.rootDidChange()
 		}
+	}
+
+	/// The root folder's node, for the grid view.
+	var rootPathNode: PathNode? {
+		rootNode
+	}
+
+	/// The current search results, or nil when not searching.
+	var searchResults: [PathNode]? {
+		filteredNodes?.compactMap { $0 as? PathNode }
+	}
+
+	/// Clears the search field and shows the folders again.
+	func endSearch() {
+		searchField?.stringValue = ""
+		filterString = ""
 	}
 
 	override init() {
@@ -212,6 +232,7 @@ class FileTreeDataSource: NSObject, NSOutlineViewDataSource, NSSearchFieldDelega
 				if captured == _filterString {
 					filteredNodes = results
 					outlineView?.reloadData()
+					gridView?.searchDidChange()
 				}
 			}
 		}
@@ -226,7 +247,7 @@ class FileTreeDataSource: NSObject, NSOutlineViewDataSource, NSSearchFieldDelega
 		}
 	}
 
-	private func nodeForPath(_ path: String) -> PathNode? {
+	func nodeForPath(_ path: String) -> PathNode? {
 		let rootPath = rootURL?.path ?? ""
 		let replaced = (path as NSString).replacingOccurrences(of: rootPath + "/", with: "", options: .anchored, range: NSRange(location: 0, length: (path as NSString).length))
 		var relativePath = (replaced as NSString).standardizingPath
@@ -314,5 +335,6 @@ class FileTreeDataSource: NSObject, NSOutlineViewDataSource, NSSearchFieldDelega
 		} else {
 			outlineView?.reloadItem(item, reloadChildren: true)
 		}
+		gridView?.nodeDidReload(item)
 	}
 }

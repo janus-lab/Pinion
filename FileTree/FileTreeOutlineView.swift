@@ -15,6 +15,12 @@ class FileTreeOutlineView: NSOutlineView {
 		target = delegate
 	}
 
+	// While the grid view is showing, the tree is hidden and must not take
+	// the keyboard, or Return would play its invisible selection.
+	override var acceptsFirstResponder: Bool {
+		!(enclosingScrollView?.isHidden ?? false) && super.acceptsFirstResponder
+	}
+
 	override func keyDown(with event: NSEvent) {
 		let modifiers = event.modifierFlags.intersection([.command, .shift, .control, .option])
 		let characters = event.characters ?? ""
