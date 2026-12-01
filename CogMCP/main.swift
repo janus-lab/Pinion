@@ -13,7 +13,7 @@
 
 import Foundation
 
-let appGroupIdentifier = "group.org.cogx.cog"
+let appGroupIdentifier = "group.io.github.janus-lab.pinion"
 let socketName = "ipc.sock"
 
 func fail(_ message: String) -> Never {

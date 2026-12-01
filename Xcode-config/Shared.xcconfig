@@ -5,10 +5,10 @@
 // with the following build setting:
 // DEVELOPMENT_TEAM = [Your TeamID]
 
-// The application group (group.org.cogx.cog) in Cog.entitlements and
-// CogMCP.entitlements is registered to the upstream team, so automatic
-// signing with any other team fails with “An Application Group with
-// Identifier 'group.org.cogx.cog' is not available”.
+// The application group (group.io.github.janus-lab.pinion) in Cog.entitlements and
+// CogMCP.entitlements is registered to no team, so automatic signing
+// with your team can fail with “An Application Group with
+// Identifier 'group.io.github.janus-lab.pinion' is not available”.
 // Rather than renaming the group, also add this to DEVELOPMENT_TEAM.xcconfig:
 // PROVISIONING_PROFILE_SUPPORTED = NO
 // The app is then signed with your development certificate and keeps the

@@ -23,8 +23,8 @@ iOS/prepare.sh                               # iOS only: builds ThirdParty/*/ios
 - Instead of running `iOS/prepare.sh`, you can download the `ios-libraries` artifact of the "Check if Cog builds
   for iOS" workflow and unpack it into place.
 - `Xcode-config/DEVELOPMENT_TEAM.xcconfig` is gitignored and needs two lines: `DEVELOPMENT_TEAM = …` and
-  `PROVISIONING_PROFILE_SUPPORTED = NO`. The second is needed because the `group.org.cogx.cog` App Group is
-  registered to the upstream team. `Xcode-config/Shared.xcconfig` explains both.
+  `PROVISIONING_PROFILE_SUPPORTED = NO`. The second is needed because the `group.io.github.janus-lab.pinion` App Group is
+  registered to no team. `Xcode-config/Shared.xcconfig` explains both.
 - Never put a team ID, `CODE_SIGN_IDENTITY` or `CODE_SIGN_STYLE` into a `project.pbxproj`. The pre-commit hook
   checks for team IDs.
 - Last.fm keys are optional and go in `Xcode-config/Secrets.xcconfig` (copy `Secrets.template.xcconfig`).
@@ -231,7 +231,7 @@ decoder (ObjC plugin) → Feeder thread → deep SPSC ring → DSP thread → sh
     around `xmlEscapeString` and the end of `printPluginInfo` in `Audio/PluginController.mm` to `#if 1`,
     build and run the macOS app, and it writes the registered plugins' types to `Cog_Info.plist` in
     `NSTemporaryDirectory()`, which is the sandbox container's `tmp` folder
-    (`~/Library/Containers/org.cogx.cog/Data/tmp/`). Merge that into the template and restore the `#if 0`.
+    (`~/Library/Containers/io.github.janus-lab.pinion/Data/tmp/`). Merge that into the template and restore the `#if 0`.
     A build-time tool that collects the plugins' types without running the app would be better.
 - Acknowledgements: edit `Acknowledgements/components.json` (or add a license under `Acknowledgements/Licenses/`),
   then run `Scripts/build-acknowledgements.py`. It writes `Acknowledgements/Acknowledgements.json` (macOS) and

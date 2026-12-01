@@ -51,7 +51,7 @@ import Combine
 	/// The Unix domain socket the server listens on, shared with the bundled
 	/// cog-mcp helper via the app-group container (both declare the group in
 	/// their entitlements, so neither trips container-protection prompts).
-	private static let appGroupIdentifier = "group.org.cogx.cog"
+	private static let appGroupIdentifier = "group.io.github.janus-lab.pinion"
 	private static let socketName = "ipc.sock"
 
 	let statusModel = RemoteControlStatusModel()
