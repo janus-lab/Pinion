@@ -1762,6 +1762,17 @@
         }
       }
     },
+    "Clear the playlist when you play?" : {
+      "comment" : "Immersive opening files tip title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Vaciar la playlist al reproducir?"
+          }
+        }
+      }
+    },
     "Clear the playlist. The song playing plays to its end." : {
       "comment" : "Immersive Up Next clear button tooltip",
       "localizations" : {
@@ -2837,6 +2848,17 @@
         }
       }
     },
+    "Don’t Show Again" : {
+      "comment" : "Immersive opening files tip button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No volver a mostrar"
+          }
+        }
+      }
+    },
     "Don’t warn me again" : {
       "comment" : "projectM warning checkbox",
       "localizations" : {
@@ -2955,6 +2977,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dinámico (de la portada)"
+          }
+        }
+      }
+    },
+    "Each album you play is added after the songs already in the playlist, so Up Next fills up with everything you played before.\n\nWith “Clear Playlist and Play”, playing an album replaces the playlist. You can change this later in Settings > Playlist, under “When opening files”." : {
+      "comment" : "Immersive opening files tip",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cada álbum que reproduces se añade tras las canciones que ya hay en la playlist, así que «A continuación» se llena con todo lo que has reproducido antes.\n\nCon «Limpiar playlist y reproducir», reproducir un álbum reemplaza la playlist. Puedes cambiarlo más tarde en Ajustes > Playlist, en «Al abrir archivos»."
           }
         }
       }

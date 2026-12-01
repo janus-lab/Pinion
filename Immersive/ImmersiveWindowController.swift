@@ -165,6 +165,7 @@ final class ImmersiveModeController: NSObject, NSMenuItemValidation {
 			window.alphaValue = 1
 			window.makeKeyAndOrderFront(nil)
 			main.orderOut(nil)
+			controller.didComeOnScreen()
 			return
 		}
 		isSwitching = true
@@ -183,6 +184,7 @@ final class ImmersiveModeController: NSObject, NSMenuItemValidation {
 		window.alphaValue = 1
 		window.makeKeyAndOrderFront(nil)
 		app?.mainWindow?.orderOut(nil)
+		windowController?.didComeOnScreen()
 	}
 
 	func leave(animated: Bool) {
@@ -866,6 +868,41 @@ final class ImmersiveWindowController: NSWindowController, NSWindowDelegate, NSS
 		browser.reloadIfStale()
 		updateLibraryStatus()
 		startTimer()
+	}
+
+	/// Shown and in front: the tip about opening files, a moment after, once
+	/// the window has come in.
+	func didComeOnScreen() {
+		NSObject.cancelPreviousPerformRequests(withTarget: self, selector: #selector(offerClearAndPlay), object: nil)
+		perform(#selector(offerClearAndPlay), with: nil, afterDelay: 0.4)
+	}
+
+	private static let openingFilesTipKey = "immersiveOpeningFilesTipAnswered"
+
+	/// Asked until it is answered: Cog adds what is played after the
+	/// playlist's songs, so Up Next kept every album played before. Not
+	/// asked when the playlist is cleared for what is played already.
+	@objc private func offerClearAndPlay() {
+		let defaults = UserDefaults.standard
+		guard !defaults.bool(forKey: Self.openingFilesTipKey),
+		      defaults.string(forKey: "openingFilesBehavior") != "clearAndPlay",
+		      ImmersiveModeController.shared.isActive,
+		      let window, window.isVisible, window.attachedSheet == nil, NSApp.modalWindow == nil else { return }
+		let alert = NSAlert()
+		alert.messageText = NSLocalizedString("Clear the playlist when you play?", comment: "Immersive opening files tip title")
+		alert.informativeText = NSLocalizedString("Each album you play is added after the songs already in the playlist, so Up Next fills up with everything you played before.\n\nWith “Clear Playlist and Play”, playing an album replaces the playlist. You can change this later in Settings > Playlist, under “When opening files”.", comment: "Immersive opening files tip")
+		alert.addButton(withTitle: NSLocalizedString("Clear Playlist and Play", comment: "Immersive opening files tip button changing the setting"))
+		let never = alert.addButton(withTitle: NSLocalizedString("Don’t Show Again", comment: "Immersive opening files tip button"))
+		// Escape answers it too, as leaving the setting as it is.
+		never.keyEquivalent = "\u{1b}"
+		let key = Self.openingFilesTipKey
+		alert.beginSheetModal(for: window) { response in
+			let defaults = UserDefaults.standard
+			defaults.set(true, forKey: key)
+			if response == .alertFirstButtonReturn {
+				defaults.set("clearAndPlay", forKey: "openingFilesBehavior")
+			}
+		}
 	}
 
 	private func startTimer() {
